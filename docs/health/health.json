@@ -28,12 +28,12 @@
   {
    "name": "Golfer statuses",
    "status": "pass",
-   "detail": "All recognized: Scheduled 20."
+   "detail": "All recognized: Cut 1, Scheduled 19."
   },
   {
    "name": "Scores add up",
    "status": "pass",
-   "detail": "20 of 20 golfers' round scores match their total."
+   "detail": "19 of 19 golfers' round scores match their total."
   },
   {
    "name": "Cut",
@@ -287,7 +287,7 @@
     "person": "Alan",
     "rank": 2,
     "total": "-25",
-    "usable": 6,
+    "usable": 5,
     "counting": 5,
     "golfers": [
      {
@@ -309,9 +309,9 @@
      {
       "name": "Justin Thomas",
       "espn": "Justin Thomas",
-      "score": "+2",
-      "status": "11:22 AM",
-      "out": false,
+      "score": null,
+      "status": "WD",
+      "out": true,
       "counts": false
      },
      {
@@ -715,7 +715,7 @@
   ],
   "field_size": 20,
   "error": null,
-  "updated": "2026-12-04T17:50-05:00",
+  "updated": "2026-12-04T22:56-05:00",
   "snapshots": [
    {
     "day": 1,
@@ -1391,6 +1391,6 @@
   "Judy"
  ],
  "year": 2026,
- "updated": "2026-12-04T17:50-05:00",
+ "updated": "2026-12-04T22:56-05:00",
  "signature": "[[\"Majors on ESPN's schedule\", \"pass\", \"\"], [\"Pool page updates\", \"pass\", \"\"], [\"This week's tournament\", \"pass\", \"\"], [\"Leaderboard feed (main source)\", \"pass\", \"\"], [\"Backup sources\", \"pass\", \"\"], [\"Golfer statuses\", \"pass\", \"\"], [\"Scores add up\", \"pass\", \"\"], [\"Cut\", \"pass\", \"\"], [\"Pool scoring\", \"pass\", \"\"], [\"Day files\", \"pass\", \"\"], [\"Roster names\", \"pass\", \"All 48 found on ESPN this year, spelled as in the teams file.\"]]"
 }
