@@ -28,12 +28,12 @@
   {
    "name": "Golfer statuses",
    "status": "pass",
-   "detail": "All recognized: Cut 1, Scheduled 19."
+   "detail": "All recognized: Cut 1, Finish 11, In_Progress 8."
   },
   {
    "name": "Scores add up",
    "status": "pass",
-   "detail": "19 of 19 golfers' round scores match their total."
+   "detail": "11 of 11 golfers' round scores match their total."
   },
   {
    "name": "Cut",
@@ -43,7 +43,7 @@
   {
    "name": "Pool scoring",
    "status": "pass",
-   "detail": "David would lead at -29. 17 of 48 pool golfers are in this field."
+   "detail": "Alan would lead at -40. 17 of 48 pool golfers are in this field."
   },
   {
    "name": "Day files",
@@ -75,8 +75,8 @@
   "standings": [
    {
     "person": "David",
-    "rank": 1,
-    "total": "-29",
+    "rank": 2,
+    "total": "-28",
     "usable": 5,
     "counting": 5,
     "golfers": [
@@ -84,7 +84,7 @@
       "name": "Scottie Scheffler",
       "espn": "Scottie Scheffler",
       "score": "-10",
-      "status": "12:55 PM",
+      "status": "14",
       "out": false,
       "counts": true
      },
@@ -108,7 +108,7 @@
       "name": "Matt Fitzpatrick",
       "espn": "Matt Fitzpatrick",
       "score": "-7",
-      "status": "12:44 PM",
+      "status": "14",
       "out": false,
       "counts": true
      },
@@ -139,8 +139,8 @@
      {
       "name": "Akshay Bhatia",
       "espn": "Akshay Bhatia",
-      "score": "-1",
-      "status": "11:33 AM",
+      "score": "E",
+      "status": "F",
       "out": false,
       "counts": true
      },
@@ -148,7 +148,7 @@
       "name": "Sam Burns",
       "espn": "Sam Burns",
       "score": "-6",
-      "status": "12:22 PM",
+      "status": "17",
       "out": false,
       "counts": true
      },
@@ -156,7 +156,7 @@
       "name": "Jacob Bridgeman",
       "espn": "Jacob Bridgeman",
       "score": "-5",
-      "status": "12:22 PM",
+      "status": "17",
       "out": false,
       "counts": true
      },
@@ -221,7 +221,7 @@
       "name": "Hideki Matsuyama",
       "espn": "Hideki Matsuyama",
       "score": "-6",
-      "status": "12:33 PM",
+      "status": "15",
       "out": false,
       "counts": true
      },
@@ -285,8 +285,8 @@
    },
    {
     "person": "Alan",
-    "rank": 2,
-    "total": "-25",
+    "rank": 1,
+    "total": "-40",
     "usable": 5,
     "counting": 5,
     "golfers": [
@@ -302,7 +302,7 @@
       "name": "J.J. Spaun",
       "espn": "J.J. Spaun",
       "score": "-8",
-      "status": "12:44 PM",
+      "status": "14",
       "out": false,
       "counts": true
      },
@@ -317,8 +317,8 @@
      {
       "name": "Cameron Young",
       "espn": "Cameron Young",
-      "score": "-5",
-      "status": "12:11 PM",
+      "score": "-13",
+      "status": "F",
       "out": false,
       "counts": true
      },
@@ -341,8 +341,8 @@
      {
       "name": "Keegan Bradley",
       "espn": "Keegan Bradley",
-      "score": "-3",
-      "status": "11:55 AM",
+      "score": "-6",
+      "status": "F",
       "out": false,
       "counts": true
      },
@@ -350,7 +350,7 @@
       "name": "Si Woo Kim",
       "espn": "Si Woo Kim",
       "score": "-6",
-      "status": "12:33 PM",
+      "status": "15",
       "out": false,
       "counts": true
      },
@@ -365,8 +365,8 @@
      {
       "name": "Ryan Gerard",
       "espn": "Ryan Gerard",
-      "score": "-3",
-      "status": "11:55 AM",
+      "score": "-7",
+      "status": "F",
       "out": false,
       "counts": true
      },
@@ -399,7 +399,7 @@
       "name": "Xander Schauffele",
       "espn": "Xander Schauffele",
       "score": "-9",
-      "status": "12:55 PM",
+      "status": "14",
       "out": false,
       "counts": true
      },
@@ -422,8 +422,8 @@
      {
       "name": "Robert MacIntyre",
       "espn": "Robert MacIntyre",
-      "score": "+2",
-      "status": "11:11 AM",
+      "score": "+3",
+      "status": "F",
       "out": false,
       "counts": true
      },
@@ -438,24 +438,24 @@
      {
       "name": "Chris Gotterup",
       "espn": "Chris Gotterup",
-      "score": "-1",
-      "status": "11:33 AM",
+      "score": "E",
+      "status": "F",
       "out": false,
       "counts": true
      },
      {
       "name": "Sepp Straka",
       "espn": "Sepp Straka",
-      "score": "-5",
-      "status": "12:11 PM",
+      "score": "-4",
+      "status": "F",
       "out": false,
       "counts": true
      },
      {
       "name": "Michael Brennan",
       "espn": "Michael Brennan",
-      "score": "-3",
-      "status": "11:44 AM",
+      "score": "-6",
+      "status": "F",
       "out": false,
       "counts": true
      },
@@ -715,7 +715,7 @@
   ],
   "field_size": 20,
   "error": null,
-  "updated": "2026-12-05T07:49-05:00",
+  "updated": "2026-12-05T15:59-05:00",
   "snapshots": [
    {
     "day": 1,
@@ -1391,6 +1391,6 @@
   "Judy"
  ],
  "year": 2026,
- "updated": "2026-12-05T07:49-05:00",
+ "updated": "2026-12-05T15:59-05:00",
  "signature": "[[\"Majors on ESPN's schedule\", \"pass\", \"\"], [\"Pool page updates\", \"pass\", \"\"], [\"This week's tournament\", \"pass\", \"\"], [\"Leaderboard feed (main source)\", \"pass\", \"\"], [\"Backup sources\", \"pass\", \"\"], [\"Golfer statuses\", \"pass\", \"\"], [\"Scores add up\", \"pass\", \"\"], [\"Cut\", \"pass\", \"\"], [\"Pool scoring\", \"pass\", \"\"], [\"Day files\", \"pass\", \"\"], [\"Roster names\", \"pass\", \"All 48 found on ESPN this year, spelled as in the teams file.\"]]"
 }
