@@ -28,12 +28,12 @@
   {
    "name": "Golfer statuses",
    "status": "pass",
-   "detail": "All recognized: Cut 1, Scheduled 19."
+   "detail": "All recognized: Cut 1, In_Progress 19."
   },
   {
    "name": "Scores add up",
    "status": "pass",
-   "detail": "19 of 19 golfers' round scores match their total."
+   "detail": "No finished rounds to check yet."
   },
   {
    "name": "Cut",
@@ -84,7 +84,7 @@
       "name": "Scottie Scheffler",
       "espn": "Scottie Scheffler",
       "score": "-14",
-      "status": "12:30 PM",
+      "status": "6",
       "out": false,
       "counts": true
      },
@@ -108,7 +108,7 @@
       "name": "Matt Fitzpatrick",
       "espn": "Matt Fitzpatrick",
       "score": "-13",
-      "status": "12:19 PM",
+      "status": "6",
       "out": false,
       "counts": true
      },
@@ -140,7 +140,7 @@
       "name": "Akshay Bhatia",
       "espn": "Akshay Bhatia",
       "score": "E",
-      "status": "11:08 AM",
+      "status": "12",
       "out": false,
       "counts": true
      },
@@ -148,7 +148,7 @@
       "name": "Sam Burns",
       "espn": "Sam Burns",
       "score": "-14",
-      "status": "12:30 PM",
+      "status": "6",
       "out": false,
       "counts": true
      },
@@ -156,7 +156,7 @@
       "name": "Jacob Bridgeman",
       "espn": "Jacob Bridgeman",
       "score": "-8",
-      "status": "11:57 AM",
+      "status": "8",
       "out": false,
       "counts": true
      },
@@ -221,7 +221,7 @@
       "name": "Hideki Matsuyama",
       "espn": "Hideki Matsuyama",
       "score": "-5",
-      "status": "11:30 AM",
+      "status": "10",
       "out": false,
       "counts": true
      },
@@ -302,7 +302,7 @@
       "name": "J.J. Spaun",
       "espn": "J.J. Spaun",
       "score": "-12",
-      "status": "11:57 AM",
+      "status": "8",
       "out": false,
       "counts": true
      },
@@ -318,7 +318,7 @@
       "name": "Cameron Young",
       "espn": "Cameron Young",
       "score": "-13",
-      "status": "12:19 PM",
+      "status": "6",
       "out": false,
       "counts": true
      },
@@ -342,7 +342,7 @@
       "name": "Keegan Bradley",
       "espn": "Keegan Bradley",
       "score": "-6",
-      "status": "11:30 AM",
+      "status": "10",
       "out": false,
       "counts": true
      },
@@ -350,7 +350,7 @@
       "name": "Si Woo Kim",
       "espn": "Si Woo Kim",
       "score": "-12",
-      "status": "12:08 PM",
+      "status": "7",
       "out": false,
       "counts": true
      },
@@ -366,7 +366,7 @@
       "name": "Ryan Gerard",
       "espn": "Ryan Gerard",
       "score": "-7",
-      "status": "11:46 AM",
+      "status": "9",
       "out": false,
       "counts": true
      },
@@ -399,7 +399,7 @@
       "name": "Xander Schauffele",
       "espn": "Xander Schauffele",
       "score": "-13",
-      "status": "12:08 PM",
+      "status": "7",
       "out": false,
       "counts": true
      },
@@ -423,7 +423,7 @@
       "name": "Robert MacIntyre",
       "espn": "Robert MacIntyre",
       "score": "+3",
-      "status": "10:57 AM",
+      "status": "15",
       "out": false,
       "counts": true
      },
@@ -439,7 +439,7 @@
       "name": "Chris Gotterup",
       "espn": "Chris Gotterup",
       "score": "E",
-      "status": "10:57 AM",
+      "status": "15",
       "out": false,
       "counts": true
      },
@@ -447,7 +447,7 @@
       "name": "Sepp Straka",
       "espn": "Sepp Straka",
       "score": "-4",
-      "status": "11:08 AM",
+      "status": "12",
       "out": false,
       "counts": true
      },
@@ -455,7 +455,7 @@
       "name": "Michael Brennan",
       "espn": "Michael Brennan",
       "score": "-6",
-      "status": "11:46 AM",
+      "status": "9",
       "out": false,
       "counts": true
      },
@@ -715,7 +715,7 @@
   ],
   "field_size": 20,
   "error": null,
-  "updated": "2026-12-06T05:16-05:00",
+  "updated": "2026-12-06T13:48-05:00",
   "snapshots": [
    {
     "day": 1,
@@ -1425,6 +1425,6 @@
   "Judy"
  ],
  "year": 2026,
- "updated": "2026-12-06T05:16-05:00",
+ "updated": "2026-12-06T13:48-05:00",
  "signature": "[[\"Majors on ESPN's schedule\", \"pass\", \"\"], [\"Pool page updates\", \"pass\", \"\"], [\"This week's tournament\", \"pass\", \"\"], [\"Leaderboard feed (main source)\", \"pass\", \"\"], [\"Backup sources\", \"pass\", \"\"], [\"Golfer statuses\", \"pass\", \"\"], [\"Scores add up\", \"pass\", \"\"], [\"Cut\", \"pass\", \"\"], [\"Pool scoring\", \"pass\", \"\"], [\"Day files\", \"pass\", \"\"], [\"Roster names\", \"pass\", \"All 48 found on ESPN this year, spelled as in the teams file.\"]]"
 }
