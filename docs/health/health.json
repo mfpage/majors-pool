@@ -28,12 +28,12 @@
   {
    "name": "Golfer statuses",
    "status": "pass",
-   "detail": "All recognized: Cut 1, In_Progress 19."
+   "detail": "All recognized: Cut 1, Finish 19."
   },
   {
    "name": "Scores add up",
    "status": "pass",
-   "detail": "No finished rounds to check yet."
+   "detail": "19 of 19 golfers' round scores match their total."
   },
   {
    "name": "Cut",
@@ -43,12 +43,12 @@
   {
    "name": "Pool scoring",
    "status": "pass",
-   "detail": "Alan would lead at -50. 17 of 48 pool golfers are in this field."
+   "detail": "Alan would lead at -63. 17 of 48 pool golfers are in this field."
   },
   {
    "name": "Day files",
    "status": "pass",
-   "detail": "Saved: Day 1, Day 2, Day 3."
+   "detail": "Saved: Day 1, Day 2, Day 3, Day 4."
   },
   {
    "name": "Roster names",
@@ -61,7 +61,7 @@
   "key": "health",
   "name": "Hero World Challenge",
   "event_id": "401850982",
-  "state": "live",
+  "state": "final",
   "start": "2026-12-03",
   "end": "2026-12-06",
   "venue": {
@@ -76,15 +76,15 @@
    {
     "person": "David",
     "rank": 2,
-    "total": "-49",
+    "total": "-59",
     "usable": 5,
     "counting": 5,
     "golfers": [
      {
       "name": "Scottie Scheffler",
       "espn": "Scottie Scheffler",
-      "score": "-14",
-      "status": "6",
+      "score": "-22",
+      "status": "F",
       "out": false,
       "counts": true
      },
@@ -108,7 +108,7 @@
       "name": "Matt Fitzpatrick",
       "espn": "Matt Fitzpatrick",
       "score": "-13",
-      "status": "6",
+      "status": "F",
       "out": false,
       "counts": true
      },
@@ -139,8 +139,8 @@
      {
       "name": "Akshay Bhatia",
       "espn": "Akshay Bhatia",
-      "score": "E",
-      "status": "12",
+      "score": "+2",
+      "status": "F",
       "out": false,
       "counts": true
      },
@@ -148,15 +148,15 @@
       "name": "Sam Burns",
       "espn": "Sam Burns",
       "score": "-14",
-      "status": "6",
+      "status": "F",
       "out": false,
       "counts": true
      },
      {
       "name": "Jacob Bridgeman",
       "espn": "Jacob Bridgeman",
-      "score": "-8",
-      "status": "8",
+      "score": "-12",
+      "status": "F",
       "out": false,
       "counts": true
      },
@@ -181,7 +181,7 @@
    {
     "person": "Michael",
     "rank": 4,
-    "total": "-5",
+    "total": "-2",
     "usable": 1,
     "counting": 1,
     "golfers": [
@@ -220,8 +220,8 @@
      {
       "name": "Hideki Matsuyama",
       "espn": "Hideki Matsuyama",
-      "score": "-5",
-      "status": "10",
+      "score": "-2",
+      "status": "F",
       "out": false,
       "counts": true
      },
@@ -286,7 +286,7 @@
    {
     "person": "Alan",
     "rank": 1,
-    "total": "-50",
+    "total": "-63",
     "usable": 5,
     "counting": 5,
     "golfers": [
@@ -301,8 +301,8 @@
      {
       "name": "J.J. Spaun",
       "espn": "J.J. Spaun",
-      "score": "-12",
-      "status": "8",
+      "score": "-13",
+      "status": "F",
       "out": false,
       "counts": true
      },
@@ -317,8 +317,8 @@
      {
       "name": "Cameron Young",
       "espn": "Cameron Young",
-      "score": "-13",
-      "status": "6",
+      "score": "-20",
+      "status": "F",
       "out": false,
       "counts": true
      },
@@ -342,15 +342,15 @@
       "name": "Keegan Bradley",
       "espn": "Keegan Bradley",
       "score": "-6",
-      "status": "10",
+      "status": "F",
       "out": false,
       "counts": true
      },
      {
       "name": "Si Woo Kim",
       "espn": "Si Woo Kim",
-      "score": "-12",
-      "status": "7",
+      "score": "-14",
+      "status": "F",
       "out": false,
       "counts": true
      },
@@ -365,8 +365,8 @@
      {
       "name": "Ryan Gerard",
       "espn": "Ryan Gerard",
-      "score": "-7",
-      "status": "9",
+      "score": "-10",
+      "status": "F",
       "out": false,
       "counts": true
      },
@@ -391,15 +391,15 @@
    {
     "person": "Judy",
     "rank": 3,
-    "total": "-20",
+    "total": "-28",
     "usable": 5,
     "counting": 5,
     "golfers": [
      {
       "name": "Xander Schauffele",
       "espn": "Xander Schauffele",
-      "score": "-13",
-      "status": "7",
+      "score": "-14",
+      "status": "F",
       "out": false,
       "counts": true
      },
@@ -422,8 +422,8 @@
      {
       "name": "Robert MacIntyre",
       "espn": "Robert MacIntyre",
-      "score": "+3",
-      "status": "15",
+      "score": "+5",
+      "status": "F",
       "out": false,
       "counts": true
      },
@@ -438,24 +438,24 @@
      {
       "name": "Chris Gotterup",
       "espn": "Chris Gotterup",
-      "score": "E",
-      "status": "15",
+      "score": "-2",
+      "status": "F",
       "out": false,
       "counts": true
      },
      {
       "name": "Sepp Straka",
       "espn": "Sepp Straka",
-      "score": "-4",
-      "status": "12",
+      "score": "-7",
+      "status": "F",
       "out": false,
       "counts": true
      },
      {
       "name": "Michael Brennan",
       "espn": "Michael Brennan",
-      "score": "-6",
-      "status": "9",
+      "score": "-10",
+      "status": "F",
       "out": false,
       "counts": true
      },
@@ -715,7 +715,7 @@
   ],
   "field_size": 20,
   "error": null,
-  "updated": "2026-12-06T13:48-05:00",
+  "updated": "2026-12-06T19:45-05:00",
   "snapshots": [
    {
     "day": 1,
@@ -766,6 +766,23 @@
      "Michael": "-5",
      "Alan": "-50",
      "Judy": "-20"
+    }
+   },
+   {
+    "day": 4,
+    "file": "snapshots/2026 Hero World Challenge - Day 4.csv",
+    "saved": "2026-12-06T19:45-05:00",
+    "ranks": {
+     "David": 2,
+     "Michael": 4,
+     "Alan": 1,
+     "Judy": 3
+    },
+    "totals": {
+     "David": "-59",
+     "Michael": "-2",
+     "Alan": "-63",
+     "Judy": "-28"
     }
    }
   ]
@@ -1425,6 +1442,6 @@
   "Judy"
  ],
  "year": 2026,
- "updated": "2026-12-06T13:48-05:00",
+ "updated": "2026-12-06T19:45-05:00",
  "signature": "[[\"Majors on ESPN's schedule\", \"pass\", \"\"], [\"Pool page updates\", \"pass\", \"\"], [\"This week's tournament\", \"pass\", \"\"], [\"Leaderboard feed (main source)\", \"pass\", \"\"], [\"Backup sources\", \"pass\", \"\"], [\"Golfer statuses\", \"pass\", \"\"], [\"Scores add up\", \"pass\", \"\"], [\"Cut\", \"pass\", \"\"], [\"Pool scoring\", \"pass\", \"\"], [\"Day files\", \"pass\", \"\"], [\"Roster names\", \"pass\", \"All 48 found on ESPN this year, spelled as in the teams file.\"]]"
 }
