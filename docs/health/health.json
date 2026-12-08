@@ -13,12 +13,12 @@
   {
    "name": "This week's tournament",
    "status": "pass",
-   "detail": "Hero World Challenge (ESPN id 401850982)."
+   "detail": "PGA Tour Q-School presented by Korn Ferry (ESPN id 401909147)."
   },
   {
    "name": "Leaderboard feed (main source)",
    "status": "pass",
-   "detail": "20 golfers read."
+   "detail": "161 golfers read."
   },
   {
    "name": "Backup sources",
@@ -28,12 +28,12 @@
   {
    "name": "Golfer statuses",
    "status": "pass",
-   "detail": "All recognized: Cut 1, Finish 19."
+   "detail": "All recognized: Scheduled 161."
   },
   {
    "name": "Scores add up",
    "status": "pass",
-   "detail": "19 of 19 golfers' round scores match their total."
+   "detail": "No finished rounds to check yet."
   },
   {
    "name": "Cut",
@@ -43,12 +43,12 @@
   {
    "name": "Pool scoring",
    "status": "pass",
-   "detail": "Alan would lead at -63. 17 of 48 pool golfers are in this field."
+   "detail": "David would lead at E. 0 of 48 pool golfers are in this field."
   },
   {
    "name": "Day files",
    "status": "pass",
-   "detail": "Saved: Day 1, Day 2, Day 3, Day 4."
+   "detail": "None due yet."
   },
   {
    "name": "Roster names",
@@ -59,34 +59,34 @@
  "failing": [],
  "event": {
   "key": "health",
-  "name": "Hero World Challenge",
-  "event_id": "401850982",
-  "state": "final",
-  "start": "2026-12-03",
-  "end": "2026-12-06",
+  "name": "PGA Tour Q-School presented by Korn Ferry",
+  "event_id": "401909147",
+  "state": "pre",
+  "start": "2026-12-10",
+  "end": "2026-12-13",
   "venue": {
-   "course": "Albany GC",
-   "place": "New Providence, Bahamas",
-   "par": 72,
-   "yards": 7449
+   "course": "TPC Sawgrass (Dye's Valley Course)",
+   "place": "Ponte Vedra Beach, FL",
+   "par": 70,
+   "yards": 6850
   },
-  "round": 4,
+  "round": 1,
   "source": "leaderboard feed",
   "standings": [
    {
     "person": "David",
-    "rank": 2,
-    "total": "-59",
-    "usable": 5,
-    "counting": 5,
+    "rank": 1,
+    "total": "E",
+    "usable": 0,
+    "counting": 0,
     "golfers": [
      {
       "name": "Scottie Scheffler",
-      "espn": "Scottie Scheffler",
-      "score": "-22",
-      "status": "F",
-      "out": false,
-      "counts": true
+      "espn": null,
+      "score": null,
+      "status": "DNP",
+      "out": true,
+      "counts": false
      },
      {
       "name": "Ludvig Åberg",
@@ -106,11 +106,11 @@
      },
      {
       "name": "Matt Fitzpatrick",
-      "espn": "Matt Fitzpatrick",
-      "score": "-13",
-      "status": "F",
-      "out": false,
-      "counts": true
+      "espn": null,
+      "score": null,
+      "status": "DNP",
+      "out": true,
+      "counts": false
      },
      {
       "name": "Bryson DeChambeau",
@@ -138,27 +138,27 @@
      },
      {
       "name": "Akshay Bhatia",
-      "espn": "Akshay Bhatia",
-      "score": "+2",
-      "status": "F",
-      "out": false,
-      "counts": true
+      "espn": null,
+      "score": null,
+      "status": "DNP",
+      "out": true,
+      "counts": false
      },
      {
       "name": "Sam Burns",
-      "espn": "Sam Burns",
-      "score": "-14",
-      "status": "F",
-      "out": false,
-      "counts": true
+      "espn": null,
+      "score": null,
+      "status": "DNP",
+      "out": true,
+      "counts": false
      },
      {
       "name": "Jacob Bridgeman",
-      "espn": "Jacob Bridgeman",
-      "score": "-12",
-      "status": "F",
-      "out": false,
-      "counts": true
+      "espn": null,
+      "score": null,
+      "status": "DNP",
+      "out": true,
+      "counts": false
      },
      {
       "name": "Brooks Koepka",
@@ -180,10 +180,10 @@
    },
    {
     "person": "Michael",
-    "rank": 4,
-    "total": "-2",
-    "usable": 1,
-    "counting": 1,
+    "rank": 2,
+    "total": "E",
+    "usable": 0,
+    "counting": 0,
     "golfers": [
      {
       "name": "Rory McIlroy",
@@ -219,11 +219,11 @@
      },
      {
       "name": "Hideki Matsuyama",
-      "espn": "Hideki Matsuyama",
-      "score": "-2",
-      "status": "F",
-      "out": false,
-      "counts": true
+      "espn": null,
+      "score": null,
+      "status": "DNP",
+      "out": true,
+      "counts": false
      },
      {
       "name": "Tyrrell Hatton",
@@ -285,10 +285,10 @@
    },
    {
     "person": "Alan",
-    "rank": 1,
-    "total": "-63",
-    "usable": 5,
-    "counting": 5,
+    "rank": 3,
+    "total": "E",
+    "usable": 0,
+    "counting": 0,
     "golfers": [
      {
       "name": "Tommy Fleetwood",
@@ -300,27 +300,27 @@
      },
      {
       "name": "J.J. Spaun",
-      "espn": "J.J. Spaun",
-      "score": "-13",
-      "status": "F",
-      "out": false,
-      "counts": true
+      "espn": null,
+      "score": null,
+      "status": "DNP",
+      "out": true,
+      "counts": false
      },
      {
       "name": "Justin Thomas",
-      "espn": "Justin Thomas",
+      "espn": null,
       "score": null,
-      "status": "WD",
+      "status": "DNP",
       "out": true,
       "counts": false
      },
      {
       "name": "Cameron Young",
-      "espn": "Cameron Young",
-      "score": "-20",
-      "status": "F",
-      "out": false,
-      "counts": true
+      "espn": null,
+      "score": null,
+      "status": "DNP",
+      "out": true,
+      "counts": false
      },
      {
       "name": "Harris English",
@@ -340,19 +340,19 @@
      },
      {
       "name": "Keegan Bradley",
-      "espn": "Keegan Bradley",
-      "score": "-6",
-      "status": "F",
-      "out": false,
-      "counts": true
+      "espn": null,
+      "score": null,
+      "status": "DNP",
+      "out": true,
+      "counts": false
      },
      {
       "name": "Si Woo Kim",
-      "espn": "Si Woo Kim",
-      "score": "-14",
-      "status": "F",
-      "out": false,
-      "counts": true
+      "espn": null,
+      "score": null,
+      "status": "DNP",
+      "out": true,
+      "counts": false
      },
      {
       "name": "Kurt Kitayama",
@@ -364,11 +364,11 @@
      },
      {
       "name": "Ryan Gerard",
-      "espn": "Ryan Gerard",
-      "score": "-10",
-      "status": "F",
-      "out": false,
-      "counts": true
+      "espn": null,
+      "score": null,
+      "status": "DNP",
+      "out": true,
+      "counts": false
      },
      {
       "name": "Min Woo Lee",
@@ -390,18 +390,18 @@
    },
    {
     "person": "Judy",
-    "rank": 3,
-    "total": "-28",
-    "usable": 5,
-    "counting": 5,
+    "rank": 4,
+    "total": "E",
+    "usable": 0,
+    "counting": 0,
     "golfers": [
      {
       "name": "Xander Schauffele",
-      "espn": "Xander Schauffele",
-      "score": "-14",
-      "status": "F",
-      "out": false,
-      "counts": true
+      "espn": null,
+      "score": null,
+      "status": "DNP",
+      "out": true,
+      "counts": false
      },
      {
       "name": "Russell Henley",
@@ -421,11 +421,11 @@
      },
      {
       "name": "Robert MacIntyre",
-      "espn": "Robert MacIntyre",
-      "score": "+5",
-      "status": "F",
-      "out": false,
-      "counts": true
+      "espn": null,
+      "score": null,
+      "status": "DNP",
+      "out": true,
+      "counts": false
      },
      {
       "name": "Maverick McNealy",
@@ -437,27 +437,27 @@
      },
      {
       "name": "Chris Gotterup",
-      "espn": "Chris Gotterup",
-      "score": "-2",
-      "status": "F",
-      "out": false,
-      "counts": true
+      "espn": null,
+      "score": null,
+      "status": "DNP",
+      "out": true,
+      "counts": false
      },
      {
       "name": "Sepp Straka",
-      "espn": "Sepp Straka",
-      "score": "-7",
-      "status": "F",
-      "out": false,
-      "counts": true
+      "espn": null,
+      "score": null,
+      "status": "DNP",
+      "out": true,
+      "counts": false
      },
      {
       "name": "Michael Brennan",
-      "espn": "Michael Brennan",
-      "score": "-10",
-      "status": "F",
-      "out": false,
-      "counts": true
+      "espn": null,
+      "score": null,
+      "status": "DNP",
+      "out": true,
+      "counts": false
      },
      {
       "name": "Michael Kim",
@@ -497,6 +497,13 @@
   "name_check": [
    {
     "person": "David",
+    "roster": "Scottie Scheffler",
+    "espn": null,
+    "kind": "dnp",
+    "suggestion": null
+   },
+   {
+    "person": "David",
     "roster": "Ludvig Åberg",
     "espn": null,
     "kind": "dnp",
@@ -505,6 +512,13 @@
    {
     "person": "David",
     "roster": "Jon Rahm",
+    "espn": null,
+    "kind": "dnp",
+    "suggestion": null
+   },
+   {
+    "person": "David",
+    "roster": "Matt Fitzpatrick",
     "espn": null,
     "kind": "dnp",
     "suggestion": null
@@ -526,6 +540,27 @@
    {
     "person": "David",
     "roster": "Ben Griffin",
+    "espn": null,
+    "kind": "dnp",
+    "suggestion": null
+   },
+   {
+    "person": "David",
+    "roster": "Akshay Bhatia",
+    "espn": null,
+    "kind": "dnp",
+    "suggestion": null
+   },
+   {
+    "person": "David",
+    "roster": "Sam Burns",
+    "espn": null,
+    "kind": "dnp",
+    "suggestion": null
+   },
+   {
+    "person": "David",
+    "roster": "Jacob Bridgeman",
     "espn": null,
     "kind": "dnp",
     "suggestion": null
@@ -568,6 +603,13 @@
    {
     "person": "Michael",
     "roster": "Shane Lowry",
+    "espn": null,
+    "kind": "dnp",
+    "suggestion": null
+   },
+   {
+    "person": "Michael",
+    "roster": "Hideki Matsuyama",
     "espn": null,
     "kind": "dnp",
     "suggestion": null
@@ -630,6 +672,27 @@
    },
    {
     "person": "Alan",
+    "roster": "J.J. Spaun",
+    "espn": null,
+    "kind": "dnp",
+    "suggestion": null
+   },
+   {
+    "person": "Alan",
+    "roster": "Justin Thomas",
+    "espn": null,
+    "kind": "dnp",
+    "suggestion": null
+   },
+   {
+    "person": "Alan",
+    "roster": "Cameron Young",
+    "espn": null,
+    "kind": "dnp",
+    "suggestion": null
+   },
+   {
+    "person": "Alan",
     "roster": "Harris English",
     "espn": null,
     "kind": "dnp",
@@ -644,7 +707,28 @@
    },
    {
     "person": "Alan",
+    "roster": "Keegan Bradley",
+    "espn": null,
+    "kind": "dnp",
+    "suggestion": null
+   },
+   {
+    "person": "Alan",
+    "roster": "Si Woo Kim",
+    "espn": null,
+    "kind": "dnp",
+    "suggestion": null
+   },
+   {
+    "person": "Alan",
     "roster": "Kurt Kitayama",
+    "espn": null,
+    "kind": "dnp",
+    "suggestion": null
+   },
+   {
+    "person": "Alan",
+    "roster": "Ryan Gerard",
     "espn": null,
     "kind": "dnp",
     "suggestion": null
@@ -665,6 +749,13 @@
    },
    {
     "person": "Judy",
+    "roster": "Xander Schauffele",
+    "espn": null,
+    "kind": "dnp",
+    "suggestion": null
+   },
+   {
+    "person": "Judy",
     "roster": "Russell Henley",
     "espn": null,
     "kind": "dnp",
@@ -679,7 +770,35 @@
    },
    {
     "person": "Judy",
+    "roster": "Robert MacIntyre",
+    "espn": null,
+    "kind": "dnp",
+    "suggestion": null
+   },
+   {
+    "person": "Judy",
     "roster": "Maverick McNealy",
+    "espn": null,
+    "kind": "dnp",
+    "suggestion": null
+   },
+   {
+    "person": "Judy",
+    "roster": "Chris Gotterup",
+    "espn": null,
+    "kind": "dnp",
+    "suggestion": null
+   },
+   {
+    "person": "Judy",
+    "roster": "Sepp Straka",
+    "espn": null,
+    "kind": "dnp",
+    "suggestion": null
+   },
+   {
+    "person": "Judy",
+    "roster": "Michael Brennan",
     "espn": null,
     "kind": "dnp",
     "suggestion": null
@@ -713,79 +832,9 @@
     "suggestion": null
    }
   ],
-  "field_size": 20,
+  "field_size": 161,
   "error": null,
-  "updated": "2026-12-08T02:56-05:00",
-  "snapshots": [
-   {
-    "day": 1,
-    "file": "snapshots/2026 Hero World Challenge - Day 1.csv",
-    "saved": "2026-12-04T02:08-05:00",
-    "ranks": {
-     "David": 1,
-     "Michael": 4,
-     "Alan": 3,
-     "Judy": 2
-    },
-    "totals": {
-     "David": "-13",
-     "Michael": "-3",
-     "Alan": "-8",
-     "Judy": "-11"
-    }
-   },
-   {
-    "day": 2,
-    "file": "snapshots/2026 Hero World Challenge - Day 2.csv",
-    "saved": "2026-12-05T21:05-05:00",
-    "ranks": {
-     "David": 1,
-     "Michael": 4,
-     "Alan": 2,
-     "Judy": 3
-    },
-    "totals": {
-     "David": "-29",
-     "Michael": "-6",
-     "Alan": "-25",
-     "Judy": "-16"
-    }
-   },
-   {
-    "day": 3,
-    "file": "snapshots/2026 Hero World Challenge - Day 3.csv",
-    "saved": "2026-12-05T21:05-05:00",
-    "ranks": {
-     "David": 2,
-     "Michael": 4,
-     "Alan": 1,
-     "Judy": 3
-    },
-    "totals": {
-     "David": "-49",
-     "Michael": "-5",
-     "Alan": "-50",
-     "Judy": "-20"
-    }
-   },
-   {
-    "day": 4,
-    "file": "snapshots/2026 Hero World Challenge - Day 4.csv",
-    "saved": "2026-12-06T19:45-05:00",
-    "ranks": {
-     "David": 2,
-     "Michael": 4,
-     "Alan": 1,
-     "Judy": 3
-    },
-    "totals": {
-     "David": "-59",
-     "Michael": "-2",
-     "Alan": "-63",
-     "Judy": "-28"
-    }
-   }
-  ]
+  "updated": "2026-12-08T14:55-05:00"
  },
  "roster_year": 2026,
  "roster": {
@@ -1434,7 +1483,7 @@
   "401811941",
   "401811942"
  ],
- "event_name": "Hero World Challenge",
+ "event_name": "PGA Tour Q-School presented by Korn Ferry",
  "people": [
   "David",
   "Michael",
@@ -1442,6 +1491,6 @@
   "Judy"
  ],
  "year": 2026,
- "updated": "2026-12-08T02:56-05:00",
+ "updated": "2026-12-08T14:55-05:00",
  "signature": "[[\"Majors on ESPN's schedule\", \"pass\", \"\"], [\"Pool page updates\", \"pass\", \"\"], [\"This week's tournament\", \"pass\", \"\"], [\"Leaderboard feed (main source)\", \"pass\", \"\"], [\"Backup sources\", \"pass\", \"\"], [\"Golfer statuses\", \"pass\", \"\"], [\"Scores add up\", \"pass\", \"\"], [\"Cut\", \"pass\", \"\"], [\"Pool scoring\", \"pass\", \"\"], [\"Day files\", \"pass\", \"\"], [\"Roster names\", \"pass\", \"All 48 found on ESPN this year, spelled as in the teams file.\"]]"
 }
