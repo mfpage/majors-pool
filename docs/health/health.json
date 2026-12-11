@@ -28,12 +28,12 @@
   {
    "name": "Golfer statuses",
    "status": "pass",
-   "detail": "All recognized: Cut 1, Scheduled 160."
+   "detail": "All recognized: Cut 2, In_Progress 157, Scheduled 2."
   },
   {
    "name": "Scores add up",
    "status": "pass",
-   "detail": "159 of 159 golfers' round scores match their total."
+   "detail": "2 of 2 golfers' round scores match their total."
   },
   {
    "name": "Cut",
@@ -834,7 +834,7 @@
   ],
   "field_size": 161,
   "error": null,
-  "updated": "2026-12-10T19:39-05:00",
+  "updated": "2026-12-11T10:46-05:00",
   "snapshots": [
    {
     "day": 1,
@@ -1510,6 +1510,6 @@
   "Judy"
  ],
  "year": 2026,
- "updated": "2026-12-10T19:39-05:00",
+ "updated": "2026-12-11T10:46-05:00",
  "signature": "[[\"Majors on ESPN's schedule\", \"pass\", \"\"], [\"Pool page updates\", \"pass\", \"\"], [\"This week's tournament\", \"pass\", \"\"], [\"Leaderboard feed (main source)\", \"pass\", \"\"], [\"Backup sources\", \"pass\", \"\"], [\"Golfer statuses\", \"pass\", \"\"], [\"Scores add up\", \"pass\", \"\"], [\"Cut\", \"pass\", \"\"], [\"Pool scoring\", \"pass\", \"\"], [\"Day files\", \"pass\", \"\"], [\"Roster names\", \"pass\", \"All 48 found on ESPN this year, spelled as in the teams file.\"]]"
 }
