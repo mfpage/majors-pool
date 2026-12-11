@@ -28,12 +28,12 @@
   {
    "name": "Golfer statuses",
    "status": "pass",
-   "detail": "All recognized: Scheduled 161."
+   "detail": "All recognized: Cut 1, Scheduled 160."
   },
   {
    "name": "Scores add up",
    "status": "pass",
-   "detail": "No finished rounds to check yet."
+   "detail": "159 of 159 golfers' round scores match their total."
   },
   {
    "name": "Cut",
@@ -48,7 +48,7 @@
   {
    "name": "Day files",
    "status": "pass",
-   "detail": "None due yet."
+   "detail": "Saved: Day 1."
   },
   {
    "name": "Roster names",
@@ -61,7 +61,7 @@
   "key": "health",
   "name": "PGA Tour Q-School presented by Korn Ferry",
   "event_id": "401909147",
-  "state": "pre",
+  "state": "live",
   "start": "2026-12-10",
   "end": "2026-12-13",
   "venue": {
@@ -70,7 +70,7 @@
    "par": 70,
    "yards": 6850
   },
-  "round": 1,
+  "round": 2,
   "source": "leaderboard feed",
   "standings": [
    {
@@ -834,7 +834,26 @@
   ],
   "field_size": 161,
   "error": null,
-  "updated": "2026-12-10T02:36-05:00"
+  "updated": "2026-12-10T19:39-05:00",
+  "snapshots": [
+   {
+    "day": 1,
+    "file": "snapshots/2026 PGA Tour Q-School presented by Korn Ferry - Day 1.csv",
+    "saved": "2026-12-10T19:39-05:00",
+    "ranks": {
+     "David": 1,
+     "Michael": 2,
+     "Alan": 3,
+     "Judy": 4
+    },
+    "totals": {
+     "David": "E",
+     "Michael": "E",
+     "Alan": "E",
+     "Judy": "E"
+    }
+   }
+  ]
  },
  "roster_year": 2026,
  "roster": {
@@ -1491,6 +1510,6 @@
   "Judy"
  ],
  "year": 2026,
- "updated": "2026-12-10T02:36-05:00",
+ "updated": "2026-12-10T19:39-05:00",
  "signature": "[[\"Majors on ESPN's schedule\", \"pass\", \"\"], [\"Pool page updates\", \"pass\", \"\"], [\"This week's tournament\", \"pass\", \"\"], [\"Leaderboard feed (main source)\", \"pass\", \"\"], [\"Backup sources\", \"pass\", \"\"], [\"Golfer statuses\", \"pass\", \"\"], [\"Scores add up\", \"pass\", \"\"], [\"Cut\", \"pass\", \"\"], [\"Pool scoring\", \"pass\", \"\"], [\"Day files\", \"pass\", \"\"], [\"Roster names\", \"pass\", \"All 48 found on ESPN this year, spelled as in the teams file.\"]]"
 }
