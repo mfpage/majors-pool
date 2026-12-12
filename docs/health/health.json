@@ -28,17 +28,17 @@
   {
    "name": "Golfer statuses",
    "status": "pass",
-   "detail": "All recognized: Cut 2, In_Progress 157, Scheduled 2."
+   "detail": "All recognized: Cut 5, Scheduled 156."
   },
   {
    "name": "Scores add up",
    "status": "pass",
-   "detail": "2 of 2 golfers' round scores match their total."
+   "detail": "156 of 156 golfers' round scores match their total."
   },
   {
    "name": "Cut",
-   "status": "pass",
-   "detail": "Not made yet."
+   "status": "warn",
+   "detail": "Round 3 has started but nobody is marked cut. Fine if this event has no cut; otherwise the cut isn't being read."
   },
   {
    "name": "Pool scoring",
@@ -834,7 +834,7 @@
   ],
   "field_size": 161,
   "error": null,
-  "updated": "2026-12-11T10:46-05:00",
+  "updated": "2026-12-12T02:55-05:00",
   "snapshots": [
    {
     "day": 1,
@@ -1510,6 +1510,6 @@
   "Judy"
  ],
  "year": 2026,
- "updated": "2026-12-11T10:46-05:00",
- "signature": "[[\"Majors on ESPN's schedule\", \"pass\", \"\"], [\"Pool page updates\", \"pass\", \"\"], [\"This week's tournament\", \"pass\", \"\"], [\"Leaderboard feed (main source)\", \"pass\", \"\"], [\"Backup sources\", \"pass\", \"\"], [\"Golfer statuses\", \"pass\", \"\"], [\"Scores add up\", \"pass\", \"\"], [\"Cut\", \"pass\", \"\"], [\"Pool scoring\", \"pass\", \"\"], [\"Day files\", \"pass\", \"\"], [\"Roster names\", \"pass\", \"All 48 found on ESPN this year, spelled as in the teams file.\"]]"
+ "updated": "2026-12-12T02:55-05:00",
+ "signature": "[[\"Majors on ESPN's schedule\", \"pass\", \"\"], [\"Pool page updates\", \"pass\", \"\"], [\"This week's tournament\", \"pass\", \"\"], [\"Leaderboard feed (main source)\", \"pass\", \"\"], [\"Backup sources\", \"pass\", \"\"], [\"Golfer statuses\", \"pass\", \"\"], [\"Scores add up\", \"pass\", \"\"], [\"Cut\", \"warn\", \"\"], [\"Pool scoring\", \"pass\", \"\"], [\"Day files\", \"pass\", \"\"], [\"Roster names\", \"pass\", \"All 48 found on ESPN this year, spelled as in the teams file.\"]]"
 }
