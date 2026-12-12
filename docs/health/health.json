@@ -28,12 +28,12 @@
   {
    "name": "Golfer statuses",
    "status": "pass",
-   "detail": "All recognized: Cut 5, Scheduled 156."
+   "detail": "All recognized: Cut 9, Scheduled 152."
   },
   {
    "name": "Scores add up",
    "status": "pass",
-   "detail": "156 of 156 golfers' round scores match their total."
+   "detail": "152 of 152 golfers' round scores match their total."
   },
   {
    "name": "Cut",
@@ -48,7 +48,7 @@
   {
    "name": "Day files",
    "status": "pass",
-   "detail": "Saved: Day 1."
+   "detail": "Saved: Day 1, Day 2, Day 3."
   },
   {
    "name": "Roster names",
@@ -70,7 +70,7 @@
    "par": 70,
    "yards": 6850
   },
-  "round": 2,
+  "round": 4,
   "source": "leaderboard feed",
   "standings": [
    {
@@ -834,12 +834,46 @@
   ],
   "field_size": 161,
   "error": null,
-  "updated": "2026-12-12T02:55-05:00",
+  "updated": "2026-12-12T18:29-05:00",
   "snapshots": [
    {
     "day": 1,
     "file": "snapshots/2026 PGA Tour Q-School presented by Korn Ferry - Day 1.csv",
     "saved": "2026-12-10T19:39-05:00",
+    "ranks": {
+     "David": 1,
+     "Michael": 2,
+     "Alan": 3,
+     "Judy": 4
+    },
+    "totals": {
+     "David": "E",
+     "Michael": "E",
+     "Alan": "E",
+     "Judy": "E"
+    }
+   },
+   {
+    "day": 2,
+    "file": "snapshots/2026 PGA Tour Q-School presented by Korn Ferry - Day 2.csv",
+    "saved": "2026-12-12T18:29-05:00",
+    "ranks": {
+     "David": 1,
+     "Michael": 2,
+     "Alan": 3,
+     "Judy": 4
+    },
+    "totals": {
+     "David": "E",
+     "Michael": "E",
+     "Alan": "E",
+     "Judy": "E"
+    }
+   },
+   {
+    "day": 3,
+    "file": "snapshots/2026 PGA Tour Q-School presented by Korn Ferry - Day 3.csv",
+    "saved": "2026-12-12T18:29-05:00",
     "ranks": {
      "David": 1,
      "Michael": 2,
@@ -1510,6 +1544,6 @@
   "Judy"
  ],
  "year": 2026,
- "updated": "2026-12-12T02:55-05:00",
+ "updated": "2026-12-12T18:29-05:00",
  "signature": "[[\"Majors on ESPN's schedule\", \"pass\", \"\"], [\"Pool page updates\", \"pass\", \"\"], [\"This week's tournament\", \"pass\", \"\"], [\"Leaderboard feed (main source)\", \"pass\", \"\"], [\"Backup sources\", \"pass\", \"\"], [\"Golfer statuses\", \"pass\", \"\"], [\"Scores add up\", \"pass\", \"\"], [\"Cut\", \"warn\", \"\"], [\"Pool scoring\", \"pass\", \"\"], [\"Day files\", \"pass\", \"\"], [\"Roster names\", \"pass\", \"All 48 found on ESPN this year, spelled as in the teams file.\"]]"
 }
