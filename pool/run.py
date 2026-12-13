@@ -156,9 +156,16 @@ def write_pages(config: dict) -> None:
         return
     page = template.read_text(encoding="utf-8")
     years = sorted(int(p.stem) for p in (DOCS / "data").glob("[0-9][0-9][0-9][0-9].json"))
-    wanted = {f"{y}-{slug}.html" for y in years for slug in SLUGS.values()}
-    for name in wanted:
-        _write_if_changed(DOCS / name, page)
+    wanted = {}
+    for y in years:
+        for key, slug in SLUGS.items():
+            label = espn.MAJORS[key][0] if key in espn.MAJORS else "Overall"
+            # the browser tab reads "Page Family Golf Pool | 2026 Masters" from the start
+            wanted[f"{y}-{slug}.html"] = page.replace(
+                "<title>Page Family Golf Pool</title>",
+                f"<title>Page Family Golf Pool | {y} {label}</title>", 1)
+    for name, text in wanted.items():
+        _write_if_changed(DOCS / name, text)
     for old in list(DOCS.glob("[0-9][0-9][0-9][0-9]-*.html")) + list(DOCS.glob("[0-9][0-9][0-9][0-9].html")):
         if old.name not in wanted:
             old.unlink()
