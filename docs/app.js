@@ -137,7 +137,8 @@ function render() {
   ).join("") + `<a href="${pageUrl(state.year, "overall")}" data-nav ${tab === "overall" ? 'aria-current="page"' : ""}>Overall</a>`;
 
   $("#main").innerHTML = tab === "home" ? homeView(data) : tab === "overall" ? overallView(data) : majorView(majors.find((m) => m.key === tab), data);
-  document.title = `Page Family Golf Pool ${data.year}`;
+  document.title = home ? "Page Family Golf Pool"
+    : `Page Family Golf Pool | ${data.year} ${tab === "overall" ? "Overall" : (majors.find((m) => m.key === tab)?.name || "")}`;
 }
 
 function getOrder() { try { return localStorage.getItem("poolOrder") || "draft"; } catch (e) { return "draft"; } }
@@ -310,6 +311,7 @@ function renderHealth() {
   let tab = seg === "roster" ? "roster" : seg === "run" ? "checks" : (old === "roster" || old === "checks") ? old : "tournament";
   const here = HEALTH_DIR + tabs.find(([k]) => k === tab)[2];
   if (location.pathname !== here || location.hash) history.replaceState(null, "", here);
+  document.title = `Page Family Golf Pool | ${tabs.find(([k]) => k === tab)[1]}`;
   const overall = h.checks.some((c) => c.status === "fail") ? "fail" : h.checks.some((c) => c.status === "warn") ? "warn" : "pass";
   const roster = h.roster_rows || [];
   const found = roster.filter((r) => r.found).length;
