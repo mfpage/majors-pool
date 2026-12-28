@@ -61,7 +61,8 @@
    "venue": {
     "course": "Augusta National Golf Club",
     "place": "Augusta, GA",
-    "par": 72
+    "par": 72,
+    "yards": 6985
    },
    "start": "2000-04-06",
    "end": "2000-04-09",
@@ -598,7 +599,8 @@
    ],
    "field_size": 93,
    "error": null,
-   "updated": "2026-11-10T18:08-05:00"
+   "updated": "2026-11-10T18:08-05:00",
+   "venue_checked": true
   },
   {
    "key": "usopen",
@@ -608,7 +610,8 @@
    "venue": {
     "course": "Pebble Beach Golf Links",
     "place": "Pebble Beach, CA",
-    "par": 71
+    "par": 71,
+    "yards": 6846
    },
    "start": "2000-06-15",
    "end": "2000-06-18",
@@ -1159,7 +1162,8 @@
    ],
    "field_size": 156,
    "error": null,
-   "updated": "2026-11-10T18:08-05:00"
+   "updated": "2026-11-10T18:08-05:00",
+   "venue_checked": true
   },
   {
    "key": "open",
@@ -1169,7 +1173,8 @@
    "venue": {
     "course": "Old Course at St Andrews",
     "place": "St Andrews, Scotland",
-    "par": 72
+    "par": 72,
+    "yards": 7115
    },
    "start": "2000-07-20",
    "end": "2000-07-23",
@@ -1727,7 +1732,8 @@
    ],
    "field_size": 156,
    "error": null,
-   "updated": "2026-11-10T18:08-05:00"
+   "updated": "2026-11-10T18:08-05:00",
+   "venue_checked": true
   },
   {
    "key": "pga",
@@ -1737,7 +1743,8 @@
    "venue": {
     "course": "Valhalla Golf Club",
     "place": "Louisville, KY",
-    "par": 72
+    "par": 72,
+    "yards": 7167
    },
    "start": "2000-08-17",
    "end": "2000-08-20",
@@ -2267,7 +2274,8 @@
    ],
    "field_size": 150,
    "error": null,
-   "updated": "2026-11-10T18:08-05:00"
+   "updated": "2026-11-10T18:08-05:00",
+   "venue_checked": true
   }
  ],
  "updated": "2026-11-10T18:08-05:00"

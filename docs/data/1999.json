@@ -61,7 +61,8 @@
    "venue": {
     "course": "Augusta National Golf Club",
     "place": "Augusta, GA",
-    "par": 72
+    "par": 72,
+    "yards": 6985
    },
    "start": "1999-04-08",
    "end": "1999-04-11",
@@ -682,7 +683,8 @@
    ],
    "field_size": 64,
    "error": null,
-   "updated": "2026-11-10T18:08-05:00"
+   "updated": "2026-11-10T18:08-05:00",
+   "venue_checked": true
   },
   {
    "key": "usopen",
@@ -692,7 +694,8 @@
    "venue": {
     "course": "Pinehurst Resort, No. 2",
     "place": "Pinehurst, NC",
-    "par": 70
+    "par": 70,
+    "yards": 7175
    },
    "start": "1999-06-17",
    "end": "1999-06-20",
@@ -1243,7 +1246,8 @@
    ],
    "field_size": 155,
    "error": null,
-   "updated": "2026-11-10T18:08-05:00"
+   "updated": "2026-11-10T18:08-05:00",
+   "venue_checked": true
   },
   {
    "key": "open",
@@ -1253,7 +1257,8 @@
    "venue": {
     "course": "Carnoustie Golf Links",
     "place": "Carnoustie, Scotland",
-    "par": 71
+    "par": 71,
+    "yards": 7361
    },
    "start": "1999-07-15",
    "end": "1999-07-18",
@@ -1846,7 +1851,8 @@
    ],
    "field_size": 156,
    "error": null,
-   "updated": "2026-11-10T18:08-05:00"
+   "updated": "2026-11-10T18:08-05:00",
+   "venue_checked": true
   },
   {
    "key": "pga",
@@ -1856,7 +1862,8 @@
    "venue": {
     "course": "Medinah Country Club",
     "place": "Medinah, IL",
-    "par": 72
+    "par": 72,
+    "yards": 7401
    },
    "start": "1999-08-12",
    "end": "1999-08-15",
@@ -2400,7 +2407,8 @@
    ],
    "field_size": 149,
    "error": null,
-   "updated": "2026-11-10T18:08-05:00"
+   "updated": "2026-11-10T18:08-05:00",
+   "venue_checked": true
   }
  ],
  "updated": "2026-11-10T18:08-05:00"
