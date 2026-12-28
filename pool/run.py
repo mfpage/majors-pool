@@ -23,7 +23,7 @@ from zoneinfo import ZoneInfo
 from . import espn, health
 from .names import match_roster
 from .output import day_csv
-from .scoring import (Standing, build_golfers, estimate_par, fmt_score, overall,
+from .scoring import (Standing, build_golfers, estimate_par, fmt_score, overall, parse_score,
                       round_complete, standings)
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -75,6 +75,23 @@ def standing_json(s: Standing) -> dict:
             "usable": s.usable, "counting": len(s.top5), "golfers": [g(x) for x in s.golfers]}
 
 
+def repair_scores(rows: list, par: int | None) -> None:
+    """Some of ESPN's oldest leaderboards (the 2001 PGA, for one) hold stroke
+    counts where the scores to par belong, and show everyone at E. With the
+    course par known, work the scores out from the strokes instead."""
+    if not par:
+        return
+    played = [r for r in rows if not r.out and any(r.rounds)]
+    all_even = len(played) >= 10 and all(parse_score(r.score) in (0, None) for r in played)
+    for r in rows:
+        # a round "to par" of 30 or more is really a stroke count
+        r.round_to_par = [None if v is not None and abs(parse_score(v) or 0) >= 30 else v
+                          for v in r.round_to_par]
+        done = [x for x in r.rounds if x]
+        if all_even and not r.out and done:
+            r.score = fmt_score(sum(done) - par * len(done))
+
+
 def process_major(entry: dict, rows: list, source: str, teams: dict, config: dict,
                   now: datetime, snap_dir: Path) -> None:
     """Score one major from a fresh leaderboard and update its entry in place."""
@@ -84,6 +101,7 @@ def process_major(entry: dict, rows: list, source: str, teams: dict, config: dic
 
     matches = {p: match_roster(roster, field, overrides) for p, roster in teams.items()}
     par = (entry.get("venue") or {}).get("par") or estimate_par(rows)
+    repair_scores(rows, par)
 
     live = standings(teams, {p: build_golfers(teams[p], matches[p], rows_by_name)
                              for p in teams})
@@ -299,6 +317,9 @@ def update(now: datetime | None = None, fetch=espn.fetch_leaderboard, find=espn.
             continue
         if str(entry.get("event_id", "")).startswith("wiki:"):
             continue  # filled from Wikipedia by a backfill; nothing live to read
+        fix = config.get("venue_overrides", {}).get(str(year), {}).get(entry["key"])
+        if fix:  # course details ESPN lacks or has wrong (see config.json)
+            entry["venue"] = {**(entry.get("venue") or {}), **fix}
         if entry.get("event_id") and not entry.get("venue"):
             try:  # course, location and par, once per major
                 entry["venue"] = venue(entry["event_id"]) or None
