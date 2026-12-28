@@ -29,6 +29,24 @@
         "place": "Haven, WI",
         "par": 72,
         "yards": 7514
+      },
+      "open": {
+        "course": "Royal Troon Golf Club",
+        "place": "Troon, Scotland"
+      }
+    },
+    "2003": {
+      "usopen": {
+        "course": "Olympia Fields Country Club (North Course)"
+      },
+      "pga": {
+        "course": "Oak Hill Country Club (East Course)"
+      }
+    },
+    "2010": {
+      "usopen": {
+        "course": "Pebble Beach Golf Links",
+        "place": "Pebble Beach, CA"
       }
     }
   }
