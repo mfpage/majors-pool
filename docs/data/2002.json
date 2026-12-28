@@ -63,8 +63,8 @@
    "venue": {
     "course": "Augusta National Golf Club",
     "place": "Augusta, GA",
-    "par": 0,
-    "yards": 0
+    "par": 72,
+    "yards": 7270
    },
    "snapshots": [
     {
@@ -634,7 +634,8 @@
    ],
    "field_size": 98,
    "error": null,
-   "updated": "2026-11-10T18:08-05:00"
+   "updated": "2026-11-10T18:08-05:00",
+   "venue_checked": true
   },
   {
    "key": "usopen",
@@ -643,7 +644,12 @@
    "event_id": "89",
    "start": "2002-06-13",
    "end": "2002-06-16",
-   "venue": null,
+   "venue": {
+    "course": "Bethpage State Park, Black Course",
+    "place": "Farmingdale, NY",
+    "yards": 7214,
+    "par": 70
+   },
    "snapshots": [
     {
      "day": 1,
@@ -1205,7 +1211,8 @@
    ],
    "field_size": 158,
    "error": null,
-   "updated": "2026-11-10T18:08-05:00"
+   "updated": "2026-11-10T18:08-05:00",
+   "venue_checked": true
   },
   {
    "key": "open",
@@ -1214,7 +1221,12 @@
    "event_id": "94",
    "start": "2002-07-18",
    "end": "2002-07-21",
-   "venue": null,
+   "venue": {
+    "course": "Muirfield Golf Links",
+    "place": "Gullane, Scotland",
+    "yards": 7034,
+    "par": 71
+   },
    "snapshots": [
     {
      "day": 1,
@@ -1790,7 +1802,8 @@
    ],
    "field_size": 159,
    "error": null,
-   "updated": "2026-11-10T18:08-05:00"
+   "updated": "2026-11-10T18:08-05:00",
+   "venue_checked": true
   },
   {
    "key": "pga",
@@ -1799,7 +1812,12 @@
    "event_id": "50",
    "start": "2002-08-15",
    "end": "2002-08-18",
-   "venue": null,
+   "venue": {
+    "course": "Hazeltine National Golf Club",
+    "place": "Chaska, MN",
+    "yards": 7360,
+    "par": 72
+   },
    "snapshots": [
     {
      "day": 1,
@@ -2347,7 +2365,8 @@
    ],
    "field_size": 158,
    "error": null,
-   "updated": "2026-11-10T18:08-05:00"
+   "updated": "2026-11-10T18:08-05:00",
+   "venue_checked": true
   }
  ],
  "updated": "2026-11-10T18:08-05:00"

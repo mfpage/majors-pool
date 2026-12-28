@@ -63,8 +63,8 @@
    "venue": {
     "course": "Augusta National Golf Club",
     "place": "Augusta, GA",
-    "par": 0,
-    "yards": 0
+    "par": 72,
+    "yards": 6985
    },
    "snapshots": [
     {
@@ -648,7 +648,8 @@
    ],
    "field_size": 95,
    "error": null,
-   "updated": "2026-12-28T15:50-05:00"
+   "updated": "2026-12-28T15:50-05:00",
+   "venue_checked": true
   },
   {
    "key": "usopen",
@@ -657,7 +658,12 @@
    "event_id": "25",
    "start": "2001-06-14",
    "end": "2001-06-17",
-   "venue": null,
+   "venue": {
+    "course": "Southern Hills Country Club",
+    "place": "Tulsa, OK",
+    "yards": 6973,
+    "par": 70
+   },
    "snapshots": [
     {
      "day": 1,
@@ -1219,7 +1225,8 @@
    ],
    "field_size": 156,
    "error": null,
-   "updated": "2026-12-28T15:50-05:00"
+   "updated": "2026-12-28T15:50-05:00",
+   "venue_checked": true
   },
   {
    "key": "open",
@@ -1228,7 +1235,12 @@
    "event_id": "30",
    "start": "2001-07-19",
    "end": "2001-07-22",
-   "venue": null,
+   "venue": {
+    "course": "Royal Lytham & St Annes Golf Club",
+    "place": "Lytham St Annes, England",
+    "yards": 6905,
+    "par": 71
+   },
    "snapshots": [
     {
      "day": 1,
@@ -1832,7 +1844,8 @@
    ],
    "field_size": 157,
    "error": null,
-   "updated": "2026-12-28T15:50-05:00"
+   "updated": "2026-12-28T15:50-05:00",
+   "venue_checked": true
   },
   {
    "key": "pga",
@@ -2394,7 +2407,8 @@
    ],
    "field_size": 151,
    "error": null,
-   "updated": "2026-12-28T15:50-05:00"
+   "updated": "2026-12-28T15:50-05:00",
+   "venue_checked": true
   }
  ],
  "updated": "2026-12-28T15:50-05:00"
