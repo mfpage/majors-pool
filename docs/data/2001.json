@@ -12,10 +12,10 @@
    "ranks": {
     "masters": 2,
     "usopen": 1,
-    "open": 2,
+    "open": 1,
     "pga": 1
    },
-   "total": 6,
+   "total": 5,
    "place": 1
   },
   {
@@ -23,10 +23,10 @@
    "ranks": {
     "masters": 1,
     "usopen": 2,
-    "open": 1,
+    "open": 2,
     "pga": 4
    },
-   "total": 8,
+   "total": 9,
    "place": 2
   },
   {
@@ -70,7 +70,7 @@
     {
      "day": 1,
      "file": "snapshots/2001/2001 Masters - Day 1.csv",
-     "saved": "2026-12-28T15:50-05:00",
+     "saved": "2026-12-28T18:57-05:00",
      "ranks": {
       "Judy": 1,
       "David": 3,
@@ -87,7 +87,7 @@
     {
      "day": 2,
      "file": "snapshots/2001/2001 Masters - Day 2.csv",
-     "saved": "2026-12-28T15:50-05:00",
+     "saved": "2026-12-28T18:57-05:00",
      "ranks": {
       "Judy": 1,
       "David": 4,
@@ -104,7 +104,7 @@
     {
      "day": 3,
      "file": "snapshots/2001/2001 Masters - Day 3.csv",
-     "saved": "2026-12-28T15:50-05:00",
+     "saved": "2026-12-28T18:57-05:00",
      "ranks": {
       "Judy": 1,
       "David": 4,
@@ -121,7 +121,7 @@
     {
      "day": 4,
      "file": "snapshots/2001/2001 Masters - Day 4.csv",
-     "saved": "2026-12-28T15:50-05:00",
+     "saved": "2026-12-28T18:57-05:00",
      "ranks": {
       "Judy": 1,
       "David": 4,
@@ -179,7 +179,7 @@
        "counts": false
       },
       {
-       "name": "Chris.Perry",
+       "name": "Chris Perry",
        "espn": "Chris Perry",
        "score": "+2",
        "status": "F",
@@ -284,7 +284,7 @@
        "counts": false
       },
       {
-       "name": "JustinLeonard",
+       "name": "Justin Leonard",
        "espn": "Justin Leonard",
        "score": "-1",
        "status": "F",
@@ -445,7 +445,7 @@
        "counts": false
       },
       {
-       "name": "jeff Sluman",
+       "name": "Jeff Sluman",
        "espn": null,
        "score": null,
        "status": "DNP",
@@ -526,10 +526,10 @@
        "counts": false
       },
       {
-       "name": "Chad Campbell",
-       "espn": null,
+       "name": "Michael Campbell",
+       "espn": "Michael Campbell",
        "score": null,
-       "status": "DNP",
+       "status": "CUT",
        "out": true,
        "counts": false
       },
@@ -563,13 +563,6 @@
    "name_check": [
     {
      "person": "Judy",
-     "roster": "Chris.Perry",
-     "espn": "Chris Perry",
-     "kind": "spelling",
-     "suggestion": null
-    },
-    {
-     "person": "Judy",
      "roster": "Miguel Angel Jimenez",
      "espn": "Miguel Angel Jiménez",
      "kind": "spelling",
@@ -594,13 +587,6 @@
      "roster": "Lee Westwood",
      "espn": null,
      "kind": "dnp",
-     "suggestion": null
-    },
-    {
-     "person": "David",
-     "roster": "JustinLeonard",
-     "espn": "Justin Leonard",
-     "kind": "spelling",
      "suggestion": null
     },
     {
@@ -633,14 +619,7 @@
     },
     {
      "person": "Michael",
-     "roster": "jeff Sluman",
-     "espn": null,
-     "kind": "dnp",
-     "suggestion": null
-    },
-    {
-     "person": "Alan",
-     "roster": "Chad Campbell",
+     "roster": "Jeff Sluman",
      "espn": null,
      "kind": "dnp",
      "suggestion": null
@@ -648,7 +627,7 @@
    ],
    "field_size": 95,
    "error": null,
-   "updated": "2026-12-28T15:50-05:00",
+   "updated": "2026-12-28T18:57-05:00",
    "venue_checked": true
   },
   {
@@ -668,7 +647,7 @@
     {
      "day": 1,
      "file": "snapshots/2001/2001 US Open - Day 1.csv",
-     "saved": "2026-12-28T15:50-05:00",
+     "saved": "2026-12-28T18:57-05:00",
      "ranks": {
       "Judy": 3,
       "David": 4,
@@ -685,7 +664,7 @@
     {
      "day": 2,
      "file": "snapshots/2001/2001 US Open - Day 2.csv",
-     "saved": "2026-12-28T15:50-05:00",
+     "saved": "2026-12-28T18:57-05:00",
      "ranks": {
       "Judy": 2,
       "David": 3,
@@ -702,7 +681,7 @@
     {
      "day": 3,
      "file": "snapshots/2001/2001 US Open - Day 3.csv",
-     "saved": "2026-12-28T15:50-05:00",
+     "saved": "2026-12-28T18:57-05:00",
      "ranks": {
       "Judy": 2,
       "David": 4,
@@ -719,7 +698,7 @@
     {
      "day": 4,
      "file": "snapshots/2001/2001 US Open - Day 4.csv",
-     "saved": "2026-12-28T15:50-05:00",
+     "saved": "2026-12-28T18:57-05:00",
      "ranks": {
       "Judy": 2,
       "David": 3,
@@ -777,7 +756,7 @@
        "counts": true
       },
       {
-       "name": "Chris.Perry",
+       "name": "Chris Perry",
        "espn": "Chris Perry",
        "score": "+5",
        "status": "F",
@@ -882,7 +861,7 @@
        "counts": false
       },
       {
-       "name": "JustinLeonard",
+       "name": "Justin Leonard",
        "espn": "Justin Leonard",
        "score": null,
        "status": "CUT",
@@ -1043,7 +1022,7 @@
        "counts": true
       },
       {
-       "name": "jeff Sluman",
+       "name": "Jeff Sluman",
        "espn": null,
        "score": null,
        "status": "DNP",
@@ -1124,8 +1103,8 @@
        "counts": false
       },
       {
-       "name": "Chad Campbell",
-       "espn": "Chad Campbell",
+       "name": "Michael Campbell",
+       "espn": "Michael Campbell",
        "score": null,
        "status": "CUT",
        "out": true,
@@ -1161,13 +1140,6 @@
    "name_check": [
     {
      "person": "Judy",
-     "roster": "Chris.Perry",
-     "espn": "Chris Perry",
-     "kind": "spelling",
-     "suggestion": null
-    },
-    {
-     "person": "Judy",
      "roster": "Miguel Angel Jimenez",
      "espn": "Miguel Angel Jiménez",
      "kind": "spelling",
@@ -1178,13 +1150,6 @@
      "roster": "Steve Pate",
      "espn": null,
      "kind": "dnp",
-     "suggestion": null
-    },
-    {
-     "person": "David",
-     "roster": "JustinLeonard",
-     "espn": "Justin Leonard",
-     "kind": "spelling",
      "suggestion": null
     },
     {
@@ -1210,7 +1175,7 @@
     },
     {
      "person": "Michael",
-     "roster": "jeff Sluman",
+     "roster": "Jeff Sluman",
      "espn": null,
      "kind": "dnp",
      "suggestion": null
@@ -1225,7 +1190,7 @@
    ],
    "field_size": 156,
    "error": null,
-   "updated": "2026-12-28T15:50-05:00",
+   "updated": "2026-12-28T18:57-05:00",
    "venue_checked": true
   },
   {
@@ -1245,7 +1210,7 @@
     {
      "day": 1,
      "file": "snapshots/2001/2001 British Open - Day 1.csv",
-     "saved": "2026-12-28T15:50-05:00",
+     "saved": "2026-12-28T18:57-05:00",
      "ranks": {
       "Judy": 1,
       "David": 4,
@@ -1262,7 +1227,7 @@
     {
      "day": 2,
      "file": "snapshots/2001/2001 British Open - Day 2.csv",
-     "saved": "2026-12-28T15:50-05:00",
+     "saved": "2026-12-28T18:57-05:00",
      "ranks": {
       "Judy": 1,
       "David": 4,
@@ -1279,7 +1244,7 @@
     {
      "day": 3,
      "file": "snapshots/2001/2001 British Open - Day 3.csv",
-     "saved": "2026-12-28T15:50-05:00",
+     "saved": "2026-12-28T18:57-05:00",
      "ranks": {
       "Judy": 1,
       "David": 3,
@@ -1296,18 +1261,18 @@
     {
      "day": 4,
      "file": "snapshots/2001/2001 British Open - Day 4.csv",
-     "saved": "2026-12-28T15:50-05:00",
+     "saved": "2026-12-28T18:57-05:00",
      "ranks": {
-      "Judy": 1,
+      "Judy": 2,
       "David": 3,
       "Michael": 4,
-      "Alan": 2
+      "Alan": 1
      },
      "totals": {
       "Judy": "-18",
       "David": "-10",
       "Michael": "E",
-      "Alan": "-18"
+      "Alan": "-21"
      }
     }
    ],
@@ -1316,7 +1281,7 @@
    "standings": [
     {
      "person": "Judy",
-     "rank": 1,
+     "rank": 2,
      "total": "-18",
      "usable": 6,
      "counting": 5,
@@ -1354,7 +1319,7 @@
        "counts": false
       },
       {
-       "name": "Chris.Perry",
+       "name": "Chris Perry",
        "espn": "Chris Perry",
        "score": null,
        "status": "WD",
@@ -1459,7 +1424,7 @@
        "counts": true
       },
       {
-       "name": "JustinLeonard",
+       "name": "Justin Leonard",
        "espn": "Justin Leonard",
        "score": null,
        "status": "CUT",
@@ -1620,7 +1585,7 @@
        "counts": false
       },
       {
-       "name": "jeff Sluman",
+       "name": "Jeff Sluman",
        "espn": null,
        "score": null,
        "status": "DNP",
@@ -1631,9 +1596,9 @@
     },
     {
      "person": "Alan",
-     "rank": 2,
-     "total": "-18",
-     "usable": 8,
+     "rank": 1,
+     "total": "-21",
+     "usable": 9,
      "counting": 5,
      "golfers": [
       {
@@ -1666,7 +1631,7 @@
        "score": "+1",
        "status": "F",
        "out": false,
-       "counts": true
+       "counts": false
       },
       {
        "name": "Kirk Triplett",
@@ -1701,12 +1666,12 @@
        "counts": false
       },
       {
-       "name": "Chad Campbell",
-       "espn": null,
-       "score": null,
-       "status": "DNP",
-       "out": true,
-       "counts": false
+       "name": "Michael Campbell",
+       "espn": "Michael Campbell",
+       "score": "-2",
+       "status": "F",
+       "out": false,
+       "counts": true
       },
       {
        "name": "Shigeki Maruyama",
@@ -1738,13 +1703,6 @@
    "name_check": [
     {
      "person": "Judy",
-     "roster": "Chris.Perry",
-     "espn": "Chris Perry",
-     "kind": "spelling",
-     "suggestion": null
-    },
-    {
-     "person": "Judy",
      "roster": "Paul Azinger",
      "espn": null,
      "kind": "dnp",
@@ -1762,13 +1720,6 @@
      "roster": "Steve Pate",
      "espn": null,
      "kind": "dnp",
-     "suggestion": null
-    },
-    {
-     "person": "David",
-     "roster": "JustinLeonard",
-     "espn": "Justin Leonard",
-     "kind": "spelling",
      "suggestion": null
     },
     {
@@ -1815,7 +1766,7 @@
     },
     {
      "person": "Michael",
-     "roster": "jeff Sluman",
+     "roster": "Jeff Sluman",
      "espn": null,
      "kind": "dnp",
      "suggestion": null
@@ -1823,13 +1774,6 @@
     {
      "person": "Alan",
      "roster": "Kirk Triplett",
-     "espn": null,
-     "kind": "dnp",
-     "suggestion": null
-    },
-    {
-     "person": "Alan",
-     "roster": "Chad Campbell",
      "espn": null,
      "kind": "dnp",
      "suggestion": null
@@ -1844,7 +1788,7 @@
    ],
    "field_size": 157,
    "error": null,
-   "updated": "2026-12-28T15:50-05:00",
+   "updated": "2026-12-28T18:57-05:00",
    "venue_checked": true
   },
   {
@@ -1864,7 +1808,7 @@
     {
      "day": 1,
      "file": "snapshots/2001/2001 PGA Championship - Day 1.csv",
-     "saved": "2026-12-28T15:50-05:00",
+     "saved": "2026-12-28T18:57-05:00",
      "ranks": {
       "Judy": 4,
       "David": 1,
@@ -1881,7 +1825,7 @@
     {
      "day": 2,
      "file": "snapshots/2001/2001 PGA Championship - Day 2.csv",
-     "saved": "2026-12-28T15:50-05:00",
+     "saved": "2026-12-28T18:57-05:00",
      "ranks": {
       "Judy": 4,
       "David": 1,
@@ -1898,7 +1842,7 @@
     {
      "day": 3,
      "file": "snapshots/2001/2001 PGA Championship - Day 3.csv",
-     "saved": "2026-12-28T15:50-05:00",
+     "saved": "2026-12-28T18:57-05:00",
      "ranks": {
       "Judy": 4,
       "David": 1,
@@ -1915,7 +1859,7 @@
     {
      "day": 4,
      "file": "snapshots/2001/2001 PGA Championship - Day 4.csv",
-     "saved": "2026-12-28T15:50-05:00",
+     "saved": "2026-12-28T18:57-05:00",
      "ranks": {
       "Judy": 4,
       "David": 3,
@@ -1973,7 +1917,7 @@
        "counts": true
       },
       {
-       "name": "Chris.Perry",
+       "name": "Chris Perry",
        "espn": "Chris Perry",
        "score": null,
        "status": "CUT",
@@ -2078,7 +2022,7 @@
        "counts": true
       },
       {
-       "name": "JustinLeonard",
+       "name": "Justin Leonard",
        "espn": "Justin Leonard",
        "score": "-5",
        "status": "F",
@@ -2239,7 +2183,7 @@
        "counts": false
       },
       {
-       "name": "jeff Sluman",
+       "name": "Jeff Sluman",
        "espn": "Jeff Sluman",
        "score": null,
        "status": "CUT",
@@ -2320,10 +2264,10 @@
        "counts": false
       },
       {
-       "name": "Chad Campbell",
-       "espn": null,
+       "name": "Michael Campbell",
+       "espn": "Michael Campbell",
        "score": null,
-       "status": "DNP",
+       "status": "CUT",
        "out": true,
        "counts": false
       },
@@ -2357,22 +2301,8 @@
    "name_check": [
     {
      "person": "Judy",
-     "roster": "Chris.Perry",
-     "espn": "Chris Perry",
-     "kind": "spelling",
-     "suggestion": null
-    },
-    {
-     "person": "Judy",
      "roster": "Miguel Angel Jimenez",
      "espn": "Miguel Angel Jiménez",
-     "kind": "spelling",
-     "suggestion": null
-    },
-    {
-     "person": "David",
-     "roster": "JustinLeonard",
-     "espn": "Justin Leonard",
      "kind": "spelling",
      "suggestion": null
     },
@@ -2396,20 +2326,13 @@
      "espn": "José María Olazábal",
      "kind": "spelling",
      "suggestion": null
-    },
-    {
-     "person": "Alan",
-     "roster": "Chad Campbell",
-     "espn": null,
-     "kind": "dnp",
-     "suggestion": null
     }
    ],
    "field_size": 151,
    "error": null,
-   "updated": "2026-12-28T15:50-05:00",
+   "updated": "2026-12-28T18:57-05:00",
    "venue_checked": true
   }
  ],
- "updated": "2026-12-28T15:50-05:00"
+ "updated": "2026-12-28T18:57-05:00"
 }
