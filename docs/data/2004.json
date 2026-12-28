@@ -1187,9 +1187,10 @@
    "start": "2004-07-15",
    "end": "2004-07-18",
    "venue": {
-    "place": "Troon, South Ayrshire, Scotland",
+    "place": "Troon, Scotland",
     "par": 71,
-    "yards": 7175
+    "yards": 7175,
+    "course": "Royal Troon Golf Club"
    },
    "snapshots": [
     {

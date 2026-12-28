@@ -633,7 +633,8 @@
    "venue": {
     "place": "Olympia Fields, IL",
     "par": 70,
-    "yards": 7190
+    "yards": 7190,
+    "course": "Olympia Fields Country Club (North Course)"
    },
    "snapshots": [
     {
@@ -1744,7 +1745,8 @@
    "venue": {
     "place": "Rochester, NY",
     "par": 70,
-    "yards": 7134
+    "yards": 7134,
+    "course": "Oak Hill Country Club (East Course)"
    },
    "snapshots": [
     {

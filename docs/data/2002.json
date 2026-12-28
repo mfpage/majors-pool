@@ -70,7 +70,7 @@
     {
      "day": 1,
      "file": "snapshots/2002/2002 Masters - Day 1.csv",
-     "saved": "2026-11-10T18:08-05:00",
+     "saved": "2026-12-28T18:53-05:00",
      "ranks": {
       "David": 4,
       "Michael": 2,
@@ -87,7 +87,7 @@
     {
      "day": 2,
      "file": "snapshots/2002/2002 Masters - Day 2.csv",
-     "saved": "2026-11-10T18:08-05:00",
+     "saved": "2026-12-28T18:53-05:00",
      "ranks": {
       "David": 3,
       "Michael": 4,
@@ -104,7 +104,7 @@
     {
      "day": 3,
      "file": "snapshots/2002/2002 Masters - Day 3.csv",
-     "saved": "2026-11-10T18:08-05:00",
+     "saved": "2026-12-28T18:53-05:00",
      "ranks": {
       "David": 3,
       "Michael": 4,
@@ -121,7 +121,7 @@
     {
      "day": 4,
      "file": "snapshots/2002/2002 Masters - Day 4.csv",
-     "saved": "2026-11-10T18:08-05:00",
+     "saved": "2026-12-28T18:53-05:00",
      "ranks": {
       "David": 3,
       "Michael": 4,
@@ -405,10 +405,10 @@
        "counts": false
       },
       {
-       "name": "Chad Campbell",
-       "espn": null,
+       "name": "Michael Campbell",
+       "espn": "Michael Campbell",
        "score": null,
-       "status": "DNP",
+       "status": "CUT",
        "out": true,
        "counts": false
       },
@@ -445,10 +445,10 @@
        "counts": false
       },
       {
-       "name": "Toshimitsu Izawa",
-       "espn": null,
+       "name": "Toshi Izawa",
+       "espn": "Toshi Izawa",
        "score": null,
-       "status": "DNP",
+       "status": "CUT",
        "out": true,
        "counts": false
       }
@@ -598,13 +598,6 @@
     },
     {
      "person": "Alan",
-     "roster": "Chad Campbell",
-     "espn": null,
-     "kind": "dnp",
-     "suggestion": null
-    },
-    {
-     "person": "Alan",
      "roster": "Thomas Bjorn",
      "espn": "Thomas Bjørn",
      "kind": "spelling",
@@ -618,13 +611,6 @@
      "suggestion": null
     },
     {
-     "person": "Alan",
-     "roster": "Toshimitsu Izawa",
-     "espn": null,
-     "kind": "dnp",
-     "suggestion": null
-    },
-    {
      "person": "Judy",
      "roster": "Angel Cabrera",
      "espn": "Ángel Cabrera",
@@ -634,7 +620,7 @@
    ],
    "field_size": 98,
    "error": null,
-   "updated": "2026-11-10T18:08-05:00",
+   "updated": "2026-12-28T18:53-05:00",
    "venue_checked": true
   },
   {
@@ -654,7 +640,7 @@
     {
      "day": 1,
      "file": "snapshots/2002/2002 US Open - Day 1.csv",
-     "saved": "2026-11-10T18:08-05:00",
+     "saved": "2026-12-28T18:53-05:00",
      "ranks": {
       "David": 2,
       "Michael": 3,
@@ -671,7 +657,7 @@
     {
      "day": 2,
      "file": "snapshots/2002/2002 US Open - Day 2.csv",
-     "saved": "2026-11-10T18:08-05:00",
+     "saved": "2026-12-28T18:53-05:00",
      "ranks": {
       "David": 3,
       "Michael": 1,
@@ -688,7 +674,7 @@
     {
      "day": 3,
      "file": "snapshots/2002/2002 US Open - Day 3.csv",
-     "saved": "2026-11-10T18:08-05:00",
+     "saved": "2026-12-28T18:53-05:00",
      "ranks": {
       "David": 3,
       "Michael": 1,
@@ -705,7 +691,7 @@
     {
      "day": 4,
      "file": "snapshots/2002/2002 US Open - Day 4.csv",
-     "saved": "2026-11-10T18:08-05:00",
+     "saved": "2026-12-28T18:53-05:00",
      "ranks": {
       "David": 1,
       "Michael": 3,
@@ -989,10 +975,10 @@
        "counts": true
       },
       {
-       "name": "Chad Campbell",
-       "espn": null,
+       "name": "Michael Campbell",
+       "espn": "Michael Campbell",
        "score": null,
-       "status": "DNP",
+       "status": "CUT",
        "out": true,
        "counts": false
       },
@@ -1029,10 +1015,10 @@
        "counts": false
       },
       {
-       "name": "Toshimitsu Izawa",
-       "espn": null,
+       "name": "Toshi Izawa",
+       "espn": "Toshi Izawa",
        "score": null,
-       "status": "DNP",
+       "status": "WD",
        "out": true,
        "counts": false
       }
@@ -1175,13 +1161,6 @@
     },
     {
      "person": "Alan",
-     "roster": "Chad Campbell",
-     "espn": null,
-     "kind": "dnp",
-     "suggestion": null
-    },
-    {
-     "person": "Alan",
      "roster": "Thomas Bjorn",
      "espn": "Thomas Bjørn",
      "kind": "spelling",
@@ -1190,13 +1169,6 @@
     {
      "person": "Alan",
      "roster": "Miguel Angel Jimenez",
-     "espn": null,
-     "kind": "dnp",
-     "suggestion": null
-    },
-    {
-     "person": "Alan",
-     "roster": "Toshimitsu Izawa",
      "espn": null,
      "kind": "dnp",
      "suggestion": null
@@ -1211,7 +1183,7 @@
    ],
    "field_size": 158,
    "error": null,
-   "updated": "2026-11-10T18:08-05:00",
+   "updated": "2026-12-28T18:53-05:00",
    "venue_checked": true
   },
   {
@@ -1231,7 +1203,7 @@
     {
      "day": 1,
      "file": "snapshots/2002/2002 British Open - Day 1.csv",
-     "saved": "2026-11-10T18:08-05:00",
+     "saved": "2026-12-28T18:53-05:00",
      "ranks": {
       "David": 4,
       "Michael": 2,
@@ -1248,7 +1220,7 @@
     {
      "day": 2,
      "file": "snapshots/2002/2002 British Open - Day 2.csv",
-     "saved": "2026-11-10T18:08-05:00",
+     "saved": "2026-12-28T18:53-05:00",
      "ranks": {
       "David": 3,
       "Michael": 4,
@@ -1265,24 +1237,24 @@
     {
      "day": 3,
      "file": "snapshots/2002/2002 British Open - Day 3.csv",
-     "saved": "2026-11-10T18:08-05:00",
+     "saved": "2026-12-28T18:53-05:00",
      "ranks": {
       "David": 4,
       "Michael": 1,
-      "Alan": 3,
-      "Judy": 2
+      "Alan": 2,
+      "Judy": 3
      },
      "totals": {
       "David": "+10",
       "Michael": "-4",
-      "Alan": "+4",
+      "Alan": "E",
       "Judy": "+1"
      }
     },
     {
      "day": 4,
      "file": "snapshots/2002/2002 British Open - Day 4.csv",
-     "saved": "2026-11-10T18:08-05:00",
+     "saved": "2026-12-28T18:53-05:00",
      "ranks": {
       "David": 3,
       "Michael": 2,
@@ -1292,7 +1264,7 @@
      "totals": {
       "David": "-2",
       "Michael": "-14",
-      "Alan": "-14",
+      "Alan": "-20",
       "Judy": "-1"
      }
     }
@@ -1513,8 +1485,8 @@
     {
      "person": "Alan",
      "rank": 1,
-     "total": "-14",
-     "usable": 7,
+     "total": "-20",
+     "usable": 8,
      "counting": 5,
      "golfers": [
       {
@@ -1547,7 +1519,7 @@
        "score": "+5",
        "status": "F",
        "out": false,
-       "counts": true
+       "counts": false
       },
       {
        "name": "Retief Goosen",
@@ -1566,10 +1538,10 @@
        "counts": false
       },
       {
-       "name": "Chad Campbell",
-       "espn": null,
+       "name": "Michael Campbell",
+       "espn": "Michael Campbell",
        "score": null,
-       "status": "DNP",
+       "status": "CUT",
        "out": true,
        "counts": false
       },
@@ -1606,12 +1578,12 @@
        "counts": false
       },
       {
-       "name": "Toshimitsu Izawa",
-       "espn": null,
-       "score": null,
-       "status": "DNP",
-       "out": true,
-       "counts": false
+       "name": "Toshi Izawa",
+       "espn": "Toshi Izawa",
+       "score": "-1",
+       "status": "F",
+       "out": false,
+       "counts": true
       }
      ]
     },
@@ -1759,13 +1731,6 @@
     },
     {
      "person": "Alan",
-     "roster": "Chad Campbell",
-     "espn": null,
-     "kind": "dnp",
-     "suggestion": null
-    },
-    {
-     "person": "Alan",
      "roster": "Thomas Bjorn",
      "espn": "Thomas Bjørn",
      "kind": "spelling",
@@ -1786,13 +1751,6 @@
      "suggestion": null
     },
     {
-     "person": "Alan",
-     "roster": "Toshimitsu Izawa",
-     "espn": null,
-     "kind": "dnp",
-     "suggestion": null
-    },
-    {
      "person": "Judy",
      "roster": "Angel Cabrera",
      "espn": "Ángel Cabrera",
@@ -1802,7 +1760,7 @@
    ],
    "field_size": 159,
    "error": null,
-   "updated": "2026-11-10T18:08-05:00",
+   "updated": "2026-12-28T18:53-05:00",
    "venue_checked": true
   },
   {
@@ -1822,41 +1780,41 @@
     {
      "day": 1,
      "file": "snapshots/2002/2002 PGA Championship - Day 1.csv",
-     "saved": "2026-11-10T18:08-05:00",
+     "saved": "2026-12-28T18:53-05:00",
      "ranks": {
       "David": 1,
-      "Michael": 2,
-      "Alan": 4,
-      "Judy": 3
+      "Michael": 3,
+      "Alan": 2,
+      "Judy": 4
      },
      "totals": {
       "David": "-6",
       "Michael": "-4",
-      "Alan": "-2",
+      "Alan": "-4",
       "Judy": "-4"
      }
     },
     {
      "day": 2,
      "file": "snapshots/2002/2002 PGA Championship - Day 2.csv",
-     "saved": "2026-11-10T18:08-05:00",
+     "saved": "2026-12-28T18:53-05:00",
      "ranks": {
-      "David": 2,
-      "Michael": 1,
-      "Alan": 3,
+      "David": 3,
+      "Michael": 2,
+      "Alan": 1,
       "Judy": 4
      },
      "totals": {
       "David": "-9",
       "Michael": "-9",
-      "Alan": "-7",
+      "Alan": "-11",
       "Judy": "-5"
      }
     },
     {
      "day": 3,
      "file": "snapshots/2002/2002 PGA Championship - Day 3.csv",
-     "saved": "2026-11-10T18:08-05:00",
+     "saved": "2026-12-28T18:53-05:00",
      "ranks": {
       "David": 1,
       "Michael": 3,
@@ -1873,7 +1831,7 @@
     {
      "day": 4,
      "file": "snapshots/2002/2002 PGA Championship - Day 4.csv",
-     "saved": "2026-11-10T18:08-05:00",
+     "saved": "2026-12-28T18:53-05:00",
      "ranks": {
       "David": 1,
       "Michael": 4,
@@ -2105,7 +2063,7 @@
      "person": "Alan",
      "rank": 3,
      "total": "+7",
-     "usable": 7,
+     "usable": 9,
      "counting": 5,
      "golfers": [
       {
@@ -2157,11 +2115,11 @@
        "counts": true
       },
       {
-       "name": "Chad Campbell",
-       "espn": "Chad Campbell",
-       "score": null,
-       "status": "CUT",
-       "out": true,
+       "name": "Michael Campbell",
+       "espn": "Michael Campbell",
+       "score": "+4",
+       "status": "F",
+       "out": false,
        "counts": false
       },
       {
@@ -2197,11 +2155,11 @@
        "counts": true
       },
       {
-       "name": "Toshimitsu Izawa",
-       "espn": null,
-       "score": null,
-       "status": "DNP",
-       "out": true,
+       "name": "Toshi Izawa",
+       "espn": "Toshi Izawa",
+       "score": "+10",
+       "status": "F",
+       "out": false,
        "counts": false
       }
      ]
@@ -2349,13 +2307,6 @@
      "suggestion": null
     },
     {
-     "person": "Alan",
-     "roster": "Toshimitsu Izawa",
-     "espn": null,
-     "kind": "dnp",
-     "suggestion": null
-    },
-    {
      "person": "Judy",
      "roster": "Angel Cabrera",
      "espn": "Ángel Cabrera",
@@ -2365,9 +2316,9 @@
    ],
    "field_size": 158,
    "error": null,
-   "updated": "2026-11-10T18:08-05:00",
+   "updated": "2026-12-28T18:53-05:00",
    "venue_checked": true
   }
  ],
- "updated": "2026-11-10T18:08-05:00"
+ "updated": "2026-12-28T18:53-05:00"
 }
