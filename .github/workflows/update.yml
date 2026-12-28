@@ -14,11 +14,12 @@ on:
           - backfill
           - check-schedule
           - probe-event
+          - save-fields
       event_id:
         description: "ESPN tournament id (for probe-event)"
         required: false
       year:
-        description: "Season for backfill: a year, all, or blank for the current one"
+        description: "Season for backfill (a year, all, or blank for the current one); for save-fields, years like 1999-2003"
         required: false
 
 permissions:
@@ -53,6 +54,7 @@ jobs:
             backfill)       if [ -n "$YEAR" ]; then python -m pool.run --backfill "$YEAR"; else python -m pool.run --backfill; fi ;;
             check-schedule) python -m pool.run --schedule "$(TZ=America/New_York date +%Y)" ;;
             probe-event)    python -m pool.run --probe "$EVENT_ID" ;;
+            save-fields)    python -m pool.run --save-fields "${YEAR:-1999-2003}" ;;
           esac
 
       - name: Save changes
