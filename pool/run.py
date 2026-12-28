@@ -372,6 +372,11 @@ def update(now: datetime | None = None, fetch=espn.fetch_leaderboard, find=espn.
             (ROOT / ".alert").write_text("A health check newly failed. See the health page.\n")
 
     if (DOCS / "data").exists():
+        try:  # course details for past majors, a few per run
+            from . import venues
+            venues.fill(DOCS, config)
+        except Exception as exc:
+            print(f"[venues] skipped this run: {exc!r}")
         write_index()
     write_pages(config)
 
