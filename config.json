@@ -12,5 +12,24 @@
     "Gonzalo Fdez-Castano": "Gonzalo Fernandez-Castano",
     "Fredrik Jacobson": "Freddie Jacobson",
     "Jeev Singh": "Jeev Milkha Singh"
+  },
+  "venue_overrides": {
+    "_note": "Course details for majors where ESPN's record lacks them or has them wrong. Applied on every run and backfill.",
+    "2001": {
+      "pga": {
+        "course": "Atlanta Athletic Club (Highlands Course)",
+        "place": "Duluth, GA",
+        "par": 70,
+        "yards": 7213
+      }
+    },
+    "2004": {
+      "pga": {
+        "course": "Whistling Straits (Straits Course)",
+        "place": "Haven, WI",
+        "par": 72,
+        "yards": 7514
+      }
+    }
   }
 }
