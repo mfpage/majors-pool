@@ -337,3 +337,24 @@ if __name__ == "__main__":
     test_wikipedia_parser()
     test_european_tour_copy()
     print("all passed")
+
+
+def test_repair_strokes_as_scores():
+    """2001 PGA: ESPN shows everyone at E and stroke counts as round scores."""
+    from pool.espn import Row
+    from pool.run import repair_scores
+    rows = [Row(name=f"P{i}", pos="", score="E", thru="F", out="",
+                rounds=[66 + i % 3, 70, 68, 69], total=None,
+                round_to_par=[str(66 + i % 3), "70", "68", "69"]) for i in range(12)]
+    rows.append(Row(name="Cut", pos="", score="", thru="", out="CUT",
+                    rounds=[75, 74, None, None], total=None, round_to_par=["75", "74", None, None]))
+    repair_scores(rows, 70)
+    assert rows[0].score == "-7"            # 66+70+68+69 = 273, par 280
+    assert rows[1].score == "-6"
+    assert rows[0].round_to_par == [None] * 4
+    assert rows[-1].score == "" and rows[-1].round_to_par == [None] * 4
+    # a normal leaderboard is left alone
+    ok = [Row(name="A", pos="", score="-3", thru="F", out="", rounds=[67, 0, 0, 0][:1] + [None] * 3,
+              total=None, round_to_par=["-3", None, None, None])]
+    repair_scores(ok, 70)
+    assert ok[0].score == "-3" and ok[0].round_to_par[0] == "-3"
