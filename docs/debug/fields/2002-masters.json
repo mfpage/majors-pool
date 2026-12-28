@@ -1,0 +1,1086 @@
+{
+ "year": 2002,
+ "major": "Masters",
+ "source": "leaderboard feed",
+ "par": 72,
+ "golfers": [
+  {
+   "name": "Tommy Aaron",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    79,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Billy Andrade",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    75,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Chris DiMarco",
+   "score": -2,
+   "out": null,
+   "rounds": [
+    70,
+    71,
+    72,
+    73
+   ]
+  },
+  {
+   "name": "Stuart Appleby",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    80,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Joe Durant",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    74,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "David Duval",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    74,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Ernie Els",
+   "score": -6,
+   "out": null,
+   "rounds": [
+    70,
+    67,
+    72,
+    73
+   ]
+  },
+  {
+   "name": "Bob Estes",
+   "score": 10,
+   "out": null,
+   "rounds": [
+    73,
+    72,
+    75,
+    78
+   ]
+  },
+  {
+   "name": "Nick Faldo",
+   "score": -1,
+   "out": null,
+   "rounds": [
+    75,
+    67,
+    73,
+    72
+   ]
+  },
+  {
+   "name": "Brad Faxon",
+   "score": -2,
+   "out": null,
+   "rounds": [
+    71,
+    75,
+    69,
+    71
+   ]
+  },
+  {
+   "name": "Ray Floyd",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    79,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Doug Ford",
+   "score": null,
+   "out": "DNS",
+   "rounds": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Paul Azinger",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    75,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Jim Furyk",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    73,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Sergio Garcia",
+   "score": -4,
+   "out": null,
+   "rounds": [
+    68,
+    71,
+    70,
+    75
+   ]
+  },
+  {
+   "name": "Retief Goosen",
+   "score": -9,
+   "out": null,
+   "rounds": [
+    69,
+    67,
+    69,
+    74
+   ]
+  },
+  {
+   "name": "Padraig Harrington",
+   "score": -6,
+   "out": null,
+   "rounds": [
+    69,
+    70,
+    72,
+    71
+   ]
+  },
+  {
+   "name": "Seve Ballesteros",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    75,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Scott Hoch",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    76,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Charles Howell III",
+   "score": 3,
+   "out": null,
+   "rounds": [
+    74,
+    73,
+    71,
+    73
+   ]
+  },
+  {
+   "name": "Toshi Izawa",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    73,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Lee Janzen",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    74,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Miguel Angel Jiménez",
+   "score": -3,
+   "out": null,
+   "rounds": [
+    70,
+    71,
+    74,
+    70
+   ]
+  },
+  {
+   "name": "Shingo Katayama",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    78,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Jerry Kelly",
+   "score": 1,
+   "out": null,
+   "rounds": [
+    72,
+    74,
+    71,
+    72
+   ]
+  },
+  {
+   "name": "Tom Kite",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    77,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Matt Kuchar",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    73,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Bernhard Langer",
+   "score": 4,
+   "out": null,
+   "rounds": [
+    73,
+    72,
+    73,
+    74
+   ]
+  },
+  {
+   "name": "Paul Lawrie",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    75,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Tom Lehman",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    76,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Justin Leonard",
+   "score": 1,
+   "out": null,
+   "rounds": [
+    70,
+    75,
+    74,
+    70
+   ]
+  },
+  {
+   "name": "Frank Lickliter II",
+   "score": null,
+   "out": "WD",
+   "rounds": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Davis Love III",
+   "score": -1,
+   "out": null,
+   "rounds": [
+    67,
+    75,
+    74,
+    71
+   ]
+  },
+  {
+   "name": "Steve Lowery",
+   "score": 7,
+   "out": null,
+   "rounds": [
+    75,
+    71,
+    76,
+    73
+   ]
+  },
+  {
+   "name": "Sandy Lyle",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    73,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Shigeki Maruyama",
+   "score": -1,
+   "out": null,
+   "rounds": [
+    75,
+    72,
+    73,
+    67
+   ]
+  },
+  {
+   "name": "Billy Mayfair",
+   "score": 4,
+   "out": null,
+   "rounds": [
+    74,
+    71,
+    72,
+    75
+   ]
+  },
+  {
+   "name": "Scott McCarron",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    75,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Rocco Mediate",
+   "score": 6,
+   "out": null,
+   "rounds": [
+    75,
+    68,
+    77,
+    74
+   ]
+  },
+  {
+   "name": "Phil Mickelson",
+   "score": -8,
+   "out": null,
+   "rounds": [
+    69,
+    72,
+    68,
+    71
+   ]
+  },
+  {
+   "name": "Larry Mize",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    74,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Colin Montgomerie",
+   "score": -1,
+   "out": null,
+   "rounds": [
+    75,
+    71,
+    70,
+    71
+   ]
+  },
+  {
+   "name": "Byron Nelson",
+   "score": null,
+   "out": "DNS",
+   "rounds": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Greg Norman",
+   "score": 6,
+   "out": null,
+   "rounds": [
+    71,
+    76,
+    72,
+    75
+   ]
+  },
+  {
+   "name": "Mark O'Meara",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    78,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "José María Olazábal",
+   "score": -7,
+   "out": null,
+   "rounds": [
+    70,
+    69,
+    71,
+    71
+   ]
+  },
+  {
+   "name": "Arnold Palmer",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    89,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Jesper Parnevik",
+   "score": 3,
+   "out": null,
+   "rounds": [
+    70,
+    72,
+    77,
+    72
+   ]
+  },
+  {
+   "name": "Craig Perks",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    81,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Tom Pernice Jr.",
+   "score": 2,
+   "out": null,
+   "rounds": [
+    74,
+    72,
+    71,
+    73
+   ]
+  },
+  {
+   "name": "Kenny Perry",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    76,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Gary Player",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    80,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Nick Price",
+   "score": 1,
+   "out": null,
+   "rounds": [
+    70,
+    76,
+    70,
+    73
+   ]
+  },
+  {
+   "name": "Thomas Bjørn",
+   "score": 0,
+   "out": null,
+   "rounds": [
+    74,
+    67,
+    70,
+    77
+   ]
+  },
+  {
+   "name": "Rory Sabbatini",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    73,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Adam Scott",
+   "score": -3,
+   "out": null,
+   "rounds": [
+    71,
+    72,
+    72,
+    70
+   ]
+  },
+  {
+   "name": "Vijay Singh",
+   "score": -5,
+   "out": null,
+   "rounds": [
+    70,
+    65,
+    72,
+    76
+   ]
+  },
+  {
+   "name": "Jeff Sluman",
+   "score": 2,
+   "out": null,
+   "rounds": [
+    73,
+    72,
+    71,
+    74
+   ]
+  },
+  {
+   "name": "Sam Snead",
+   "score": null,
+   "out": "DNS",
+   "rounds": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Craig Stadler",
+   "score": 4,
+   "out": null,
+   "rounds": [
+    73,
+    72,
+    76,
+    71
+   ]
+  },
+  {
+   "name": "Steve Stricker",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    75,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Kevin Sutherland",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    78,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Hal Sutton",
+   "score": null,
+   "out": "WD",
+   "rounds": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Toru Taniguchi",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    80,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "David Toms",
+   "score": 6,
+   "out": null,
+   "rounds": [
+    73,
+    74,
+    76,
+    71
+   ]
+  },
+  {
+   "name": "Kirk Triplett",
+   "score": 7,
+   "out": null,
+   "rounds": [
+    74,
+    70,
+    74,
+    77
+   ]
+  },
+  {
+   "name": "Scott Verplank",
+   "score": 8,
+   "out": null,
+   "rounds": [
+    70,
+    75,
+    76,
+    75
+   ]
+  },
+  {
+   "name": "Tom Watson",
+   "score": 7,
+   "out": null,
+   "rounds": [
+    71,
+    76,
+    76,
+    72
+   ]
+  },
+  {
+   "name": "Mike Weir",
+   "score": 2,
+   "out": null,
+   "rounds": [
+    72,
+    71,
+    71,
+    76
+   ]
+  },
+  {
+   "name": "Lee Westwood",
+   "score": 9,
+   "out": null,
+   "rounds": [
+    75,
+    72,
+    74,
+    76
+   ]
+  },
+  {
+   "name": "Tiger Woods",
+   "score": -12,
+   "out": null,
+   "rounds": [
+    70,
+    69,
+    66,
+    71
+   ]
+  },
+  {
+   "name": "Ian Woosnam",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    77,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Fuzzy Zoeller",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    75,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Paul McGinley",
+   "score": 0,
+   "out": null,
+   "rounds": [
+    72,
+    74,
+    71,
+    71
+   ]
+  },
+  {
+   "name": "Robert Allenby",
+   "score": 3,
+   "out": null,
+   "rounds": [
+    73,
+    70,
+    76,
+    72
+   ]
+  },
+  {
+   "name": "Niclas Fasth",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    76,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Michael Hoey",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    75,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Gay Brewer",
+   "score": null,
+   "out": "DNS",
+   "rounds": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Mark Brooks",
+   "score": 2,
+   "out": null,
+   "rounds": [
+    74,
+    72,
+    71,
+    73
+   ]
+  },
+  {
+   "name": "Ángel Cabrera",
+   "score": -3,
+   "out": null,
+   "rounds": [
+    68,
+    71,
+    73,
+    73
+   ]
+  },
+  {
+   "name": "Mark Calcavecchia",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    79,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Michael Campbell",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    74,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Billy Casper",
+   "score": null,
+   "out": "DNS",
+   "rounds": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Bubba Dickerson",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    79,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "George Archer",
+   "score": null,
+   "out": "DNS",
+   "rounds": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Jack Burke, Jr.",
+   "score": null,
+   "out": "DNS",
+   "rounds": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Bob Goalby",
+   "score": null,
+   "out": "DNS",
+   "rounds": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Robert Hamilton",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    77,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Tim Jackson",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    76,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Herman Keiser",
+   "score": null,
+   "out": "DNS",
+   "rounds": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Chez Reavie",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    74,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Stewart Cink",
+   "score": 2,
+   "out": null,
+   "rounds": [
+    74,
+    70,
+    72,
+    74
+   ]
+  },
+  {
+   "name": "Darren Clarke",
+   "score": 1,
+   "out": null,
+   "rounds": [
+    70,
+    74,
+    73,
+    72
+   ]
+  },
+  {
+   "name": "José Coceres",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    74,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Charles Coody",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    82,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "Fred Couples",
+   "score": 6,
+   "out": null,
+   "rounds": [
+    73,
+    73,
+    76,
+    72
+   ]
+  },
+  {
+   "name": "Ben Crenshaw",
+   "score": null,
+   "out": "CUT",
+   "rounds": [
+    81,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "name": "John Daly",
+   "score": 4,
+   "out": null,
+   "rounds": [
+    74,
+    73,
+    70,
+    75
+   ]
+  }
+ ]
+}
