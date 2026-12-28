@@ -63,8 +63,8 @@
    "venue": {
     "course": "Augusta National Golf Club",
     "place": "Augusta, GA",
-    "par": 0,
-    "yards": 0
+    "par": 72,
+    "yards": 7290
    },
    "snapshots": [
     {
@@ -613,7 +613,8 @@
    ],
    "field_size": 100,
    "error": null,
-   "updated": "2026-12-28T15:51-05:00"
+   "updated": "2026-12-28T15:51-05:00",
+   "venue_checked": true
   },
   {
    "key": "usopen",
@@ -622,7 +623,12 @@
    "event_id": "170",
    "start": "2004-06-17",
    "end": "2004-06-20",
-   "venue": null,
+   "venue": {
+    "course": "Shinnecock Hills Golf Club",
+    "place": "Shinnecock Hills, NY",
+    "yards": 6996,
+    "par": 70
+   },
    "snapshots": [
     {
      "day": 1,
@@ -1170,7 +1176,8 @@
    ],
    "field_size": 156,
    "error": null,
-   "updated": "2026-12-28T15:51-05:00"
+   "updated": "2026-12-28T15:51-05:00",
+   "venue_checked": true
   },
   {
    "key": "open",
@@ -1179,7 +1186,11 @@
    "event_id": "174",
    "start": "2004-07-15",
    "end": "2004-07-18",
-   "venue": null,
+   "venue": {
+    "place": "Troon, South Ayrshire, Scotland",
+    "par": 71,
+    "yards": 7175
+   },
    "snapshots": [
     {
      "day": 1,
@@ -1755,7 +1766,8 @@
    ],
    "field_size": 156,
    "error": null,
-   "updated": "2026-12-28T15:51-05:00"
+   "updated": "2026-12-28T15:51-05:00",
+   "venue_checked": true
   },
   {
    "key": "pga",
@@ -2317,7 +2329,8 @@
    ],
    "field_size": 157,
    "error": null,
-   "updated": "2026-12-28T15:51-05:00"
+   "updated": "2026-12-28T15:51-05:00",
+   "venue_checked": true
   }
  ],
  "updated": "2026-12-28T15:51-05:00"

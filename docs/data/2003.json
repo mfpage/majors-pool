@@ -63,8 +63,8 @@
    "venue": {
     "course": "Augusta National Golf Club",
     "place": "Augusta, GA",
-    "par": 0,
-    "yards": 0
+    "par": 72,
+    "yards": 7290
    },
    "snapshots": [
     {
@@ -620,7 +620,8 @@
    ],
    "field_size": 102,
    "error": null,
-   "updated": "2026-11-10T18:08-05:00"
+   "updated": "2026-11-10T18:08-05:00",
+   "venue_checked": true
   },
   {
    "key": "usopen",
@@ -629,7 +630,11 @@
    "event_id": "136",
    "start": "2003-06-12",
    "end": "2003-06-15",
-   "venue": null,
+   "venue": {
+    "place": "Olympia Fields, IL",
+    "par": 70,
+    "yards": 7190
+   },
    "snapshots": [
     {
      "day": 1,
@@ -1163,7 +1168,8 @@
    ],
    "field_size": 157,
    "error": null,
-   "updated": "2026-11-10T18:08-05:00"
+   "updated": "2026-11-10T18:08-05:00",
+   "venue_checked": true
   },
   {
    "key": "open",
@@ -1173,10 +1179,10 @@
    "start": "2003-07-17",
    "end": "2003-07-20",
    "venue": {
-    "course": "Plainfield CC",
-    "place": "Edison",
+    "course": "Royal St George's Golf Club",
+    "place": "Sandwich, England",
     "par": 71,
-    "yards": 7145
+    "yards": 7106
    },
    "snapshots": [
     {
@@ -1725,7 +1731,8 @@
    ],
    "field_size": 157,
    "error": null,
-   "updated": "2026-11-10T18:08-05:00"
+   "updated": "2026-11-10T18:08-05:00",
+   "venue_checked": true
   },
   {
    "key": "pga",
@@ -1734,7 +1741,11 @@
    "event_id": "99",
    "start": "2003-08-14",
    "end": "2003-08-17",
-   "venue": null,
+   "venue": {
+    "place": "Rochester, NY",
+    "par": 70,
+    "yards": 7134
+   },
    "snapshots": [
     {
      "day": 1,
@@ -2275,7 +2286,8 @@
    ],
    "field_size": 157,
    "error": null,
-   "updated": "2026-11-10T18:08-05:00"
+   "updated": "2026-11-10T18:08-05:00",
+   "venue_checked": true
   }
  ],
  "updated": "2026-11-10T18:08-05:00"
