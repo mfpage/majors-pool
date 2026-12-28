@@ -358,3 +358,39 @@ def test_repair_strokes_as_scores():
               total=None, round_to_par=["-3", None, None, None])]
     repair_scores(ok, 70)
     assert ok[0].score == "-3" and ok[0].round_to_par[0] == "-3"
+
+
+def test_venue_fill(tmp_path):
+    import json
+    from pool import venues
+    assert venues.tidy_place("Pinehurst, North Carolina, U.S.") == "Pinehurst, NC"
+    assert venues.tidy_place("Sandwich, Kent, England") == "Sandwich, Kent, England"
+    # wrong course from ESPN is replaced; missing yardage filled; matching course kept
+    wrong = venues.merge({"course": "Plainfield CC", "place": "Edison", "par": 71, "yards": 7145},
+                         {"course": "Royal St George's Golf Club", "place": "Sandwich, Kent, England",
+                          "par": 71, "yards": 7106})
+    assert wrong == {"course": "Royal St George's Golf Club", "place": "Sandwich, Kent, England",
+                     "par": 71, "yards": 7106}
+    blue = venues.merge({"course": "Blue Course", "place": "", "par": 71, "yards": 7040},
+                        {"course": "Pebble Beach Golf Links", "place": "Pebble Beach, California", "par": 71})
+    assert blue["course"] == "Pebble Beach Golf Links" and blue["place"] == "Pebble Beach, CA"
+    gap = venues.merge({"course": "Augusta National Golf Club", "place": "Augusta, GA", "par": 0, "yards": 0},
+                       {"course": "Augusta National Golf Club", "place": "Augusta, Georgia", "par": 72, "yards": 7290})
+    assert gap == {"course": "Augusta National Golf Club", "place": "Augusta, GA", "par": 72, "yards": 7290}
+    same = venues.merge({"course": "St Andrews Links (Old Course)", "place": "St. Andrews, Scotland", "par": 72, "yards": 7279},
+                        {"course": "Old Course at St Andrews", "place": "St Andrews, Scotland", "par": 72, "yards": 7279})
+    assert same["course"] == "St Andrews Links (Old Course)"
+    # fill(): only finished majors, once each, results untouched
+    (tmp_path / "data").mkdir()
+    season = {"year": 2005, "majors": [
+        {"key": "masters", "name": "Masters", "state": "final", "standings": ["kept"],
+         "venue": {"course": "Augusta National Golf Club", "place": "Augusta, GA", "par": 0, "yards": 0}},
+        {"key": "pga", "name": "PGA Championship", "state": "upcoming"}]}
+    (tmp_path / "data" / "2005.json").write_text(json.dumps(season))
+    calls = []
+    html = (HERE / "fixtures" / "wiki-sample.html").read_text(encoding="utf-8")
+    n = venues.fill(tmp_path, {}, fetch=lambda t: calls.append(t) or html)
+    out = json.loads((tmp_path / "data" / "2005.json").read_text())
+    assert n == 1 and calls == ["2005 Masters Tournament"]
+    assert out["majors"][0]["venue"]["par"] == 72 and out["majors"][0]["standings"] == ["kept"]
+    assert venues.fill(tmp_path, {}, fetch=lambda t: calls.append(t) or html) == 0 and len(calls) == 1
