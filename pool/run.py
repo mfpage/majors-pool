@@ -455,13 +455,56 @@ def name_report(year: int) -> None:
         print(f"    {name}: {note}")
 
 
+def save_fields(years: list[int]) -> None:
+    """Save every golfer's results for each major in these seasons to
+    docs/debug/fields/, for checking a teams file against the whole field
+    (a pick recorded under the wrong name). Changes nothing else."""
+    from . import history
+    out_dir = DOCS / "debug" / "fields"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    for year in years:
+        path = DOCS / "data" / f"{year}.json"
+        if not path.exists():
+            print(f"[{year}] no season file")
+            continue
+        for entry in json.loads(path.read_text(encoding="utf-8")).get("majors", []):
+            eid = str(entry.get("event_id") or "")
+            try:
+                if eid.startswith("wiki:"):
+                    saved = history.load(ROOT, year, entry["key"], entry["name"])
+                    if not saved:
+                        raise LookupError("no saved leaderboard")
+                    rows, source = saved[0], "saved leaderboard"
+                elif eid:
+                    rows, source = espn.fetch_leaderboard(eid)
+                else:
+                    continue
+                par = (entry.get("venue") or {}).get("par") or estimate_par(rows)
+                repair_scores(rows, par)
+            except Exception as exc:
+                print(f"[{year} {entry['name']}] couldn't read the field: {exc}")
+                continue
+            golfers = [{"name": r.name, "score": parse_score(r.score) if not r.out else None,
+                        "out": r.out or None, "rounds": r.rounds} for r in rows]
+            (out_dir / f"{year}-{entry['key']}.json").write_text(
+                json.dumps({"year": year, "major": entry["name"], "source": source, "par": par,
+                            "golfers": golfers}, indent=1, ensure_ascii=False), encoding="utf-8")
+            print(f"[{year} {entry['name']}] saved {len(golfers)} golfers from {source}")
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--probe", metavar="EVENT_ID")
     ap.add_argument("--schedule", metavar="YEAR", type=int)
     ap.add_argument("--backfill", nargs="?", const="current", metavar="YEAR",
                     help="rebuild a season from ESPN: a year, 'all', or nothing for the current one")
+    ap.add_argument("--save-fields", metavar="YEARS",
+                    help="save full leaderboards for checking teams files, e.g. 1999-2003")
     args = ap.parse_args(argv)
+    if args.save_fields:
+        a, _, b = args.save_fields.partition("-")
+        save_fields(list(range(int(a), int(b or a) + 1)))
+        return
     if args.probe:
         probe(args.probe)
         return
