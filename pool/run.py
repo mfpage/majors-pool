@@ -40,6 +40,16 @@ def load_config() -> dict:
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
 
 
+def locked_years(config: dict) -> set[int]:
+    """Seasons confirmed against the trophies (config.json "locked_seasons").
+    Their results are never rebuilt or re-read; only course details may fill in."""
+    years = set()
+    for item in (config.get("locked_seasons") or {}).get("seasons", []):
+        a, _, b = str(item).partition("-")
+        years.update(range(int(a), int(b or a) + 1))
+    return years
+
+
 def load_teams(year: int) -> dict[str, list[str]] | None:
     p = ROOT / "teams" / f"{year} Teams.csv"
     if not p.exists():
@@ -244,6 +254,13 @@ def update(now: datetime | None = None, fetch=espn.fetch_leaderboard, find=espn.
 
     data_path = DOCS / "data" / f"{year}.json"
     data = json.loads(data_path.read_text(encoding="utf-8")) if data_path.exists() else {}
+    locked = year in locked_years(config)
+    if locked and backfill:
+        print(f"[{year}] this season is locked (locked_seasons in config.json), so it won't be rebuilt. "
+              "Remove the year there first if it really needs redoing.")
+        return False
+    if locked:
+        print(f"[{year}] season locked: results are left as they are.")
     if backfill:
         # Rebuild the season from scratch: forget saved results and day files
         data = {}
@@ -283,7 +300,7 @@ def update(now: datetime | None = None, fetch=espn.fetch_leaderboard, find=espn.
     ordered = sorted(majors.values(), key=lambda m: (m.get("start") or "9999", ORDER.index(m["key"])))
 
     fields = []  # every field read this run, for the roster name check
-    for entry in ordered:
+    for entry in ([] if locked else ordered):
         if backfill and not entry.get("event_id"):
             # ESPN has no record of this major (1999-2000): use a leaderboard
             # saved in history/ if there is one, otherwise try Wikipedia
@@ -351,7 +368,7 @@ def update(now: datetime | None = None, fetch=espn.fetch_leaderboard, find=espn.
     ordered = sorted(ordered, key=lambda m: (m.get("start") or "9999", ORDER.index(m["key"])))
     data["majors"] = ordered
 
-    changed = json.dumps(data, sort_keys=True) != before
+    changed = not locked and json.dumps(data, sort_keys=True) != before
     if changed:
         data["updated"] = now.isoformat(timespec="minutes")
         data_path.parent.mkdir(parents=True, exist_ok=True)
