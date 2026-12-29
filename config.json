@@ -49,5 +49,11 @@
         "place": "Pebble Beach, CA"
       }
     }
+  },
+  "locked_seasons": {
+    "_note": "Seasons checked against the trophies (Dec 28, 2026). Their results are never rebuilt or re-read. To redo one, remove its year here first.",
+    "seasons": [
+      "1999-2026"
+    ]
   }
 }
