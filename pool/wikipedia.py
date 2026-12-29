@@ -119,7 +119,7 @@ def parse_leaderboard(html: str) -> tuple[list[Row], int | None]:
     rows = []
     for name, rec in best.items():
         place = rec["place"]
-        out = {"CUT": "CUT", "MC": "CUT", "WD": "WD", "DQ": "DQ", "DNS": "DNS"}.get(place, "")
+        out = {"CUT": "CUT", "MC": "CUT", "WD": "WD", "DQ": "DQ", "DNS": "DNP"}.get(place, "")
         rounds = (rec["rounds"] + [None] * 4)[:4]
         to_par = [None] * 4
         if par:

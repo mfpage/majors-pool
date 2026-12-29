@@ -318,6 +318,8 @@ def _tee_time(iso: str | None) -> str:
 def _out_status(stype: dict, display: str) -> str:
     words = " ".join(str(stype.get(k, "")) for k in ("name", "description", "shortDetail")).upper()
     display = (display or "").upper()
+    if display == "DNS":
+        return "DNP"  # listed but never started: shown as did not play
     if display in OUT_STATUSES:
         return display
     if "CUT" in words and "MADE" not in words:
@@ -327,7 +329,7 @@ def _out_status(stype: dict, display: str) -> str:
     if "DISQUAL" in words or re.search(r"\bDQ\b", words):
         return "DQ"
     if "DID NOT START" in words or re.search(r"\bDNS\b", words):
-        return "DNS"
+        return "DNP"
     return ""
 
 

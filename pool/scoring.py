@@ -1,7 +1,8 @@
 """Pool scoring, ported from Golf Functions.R.
 
 Rules (unchanged from the R script):
-- A golfer who is CUT, WD, DNP, DQ or DNS doesn't count.
+- A golfer who is CUT, WD, DNP or DQ doesn't count. (A golfer ESPN lists as
+  DNS, entered but never started, is shown as DNP.)
 - Each person's best five remaining scores (to par) are added up.
 - Ranking: more usable scores first (up to five), then lower total, then the
   best single score, second best, and so on down to the fifth.

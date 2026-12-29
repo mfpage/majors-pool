@@ -241,6 +241,14 @@ def run(now: datetime, docs: Path, slug: str, teams: dict, config: dict,
                          f"Not yet: {', '.join(unseen)}." if unseen
                          else f"All {len(roster_rows)} found on ESPN this year, spelled as in the teams file."))
 
+    # Course details for every finished major: course, City, ST (or City, Country
+    # for the Open), par, yards and dates
+    from . import venues
+    gaps = venues.audit(docs)
+    checks.append(_check("Course details", "warn" if gaps else "pass",
+                         f"{len(gaps)} finished majors incomplete: " + "; ".join(gaps) + "." if gaps
+                         else "Every finished major has its course, place, par, yards and dates."))
+
     failing = {c["name"] for c in checks if c["status"] == "fail"}
     newly_failing = failing - set(prev.get("failing", []))
 

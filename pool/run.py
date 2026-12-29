@@ -102,6 +102,23 @@ def repair_scores(rows: list, par: int | None) -> None:
             r.score = fmt_score(sum(done) - par * len(done))
 
 
+def apply_backups(golfers_by_person: dict, uses: dict) -> dict:
+    """The 2002 backup rule: each person drafted a 13th golfer, used only in
+    place of a golfer who withdrew before play started through injury or
+    illness. `uses` names, per person, the golfer the backup replaced in this
+    major (config.json "backups"). Otherwise the backup is listed but doesn't count."""
+    for person, golfers in golfers_by_person.items():
+        if len(golfers) < 13:
+            continue
+        backup = golfers[12]
+        replaced = next((g for g in golfers[:12] if g.roster_name == uses.get(person)), None)
+        if replaced:
+            replaced.out, replaced.score, replaced.status = True, None, "Replaced"
+        else:
+            backup.out, backup.score, backup.status = True, None, "Backup"
+    return golfers_by_person
+
+
 def process_major(entry: dict, rows: list, source: str, teams: dict, config: dict,
                   now: datetime, snap_dir: Path) -> None:
     """Score one major from a fresh leaderboard and update its entry in place."""
@@ -113,8 +130,15 @@ def process_major(entry: dict, rows: list, source: str, teams: dict, config: dic
     par = (entry.get("venue") or {}).get("par") or estimate_par(rows)
     repair_scores(rows, par)
 
-    live = standings(teams, {p: build_golfers(teams[p], matches[p], rows_by_name)
-                             for p in teams})
+    season = (entry.get("start") or "")[:4] or str(now.year)
+    backup_rule = str(season) in config.get("backups", {})
+    uses = config.get("backups", {}).get(str(season), {}).get(entry["key"], {})
+
+    def team_golfers(**kw):
+        g = {p: build_golfers(teams[p], matches[p], rows_by_name, **kw) for p in teams}
+        return apply_backups(g, uses) if backup_rule else g
+
+    live = standings(teams, team_golfers())
 
     # End-of-day snapshots, in order, for every round now complete
     pool_rows = [rows_by_name.get(m.espn_name) if m.espn_name else None
@@ -125,9 +149,7 @@ def process_major(entry: dict, rows: list, source: str, teams: dict, config: dic
             continue
         if not round_complete(day, pool_rows, rows, par):
             break
-        day_st = standings(teams, {p: build_golfers(teams[p], matches[p], rows_by_name, day=day, par=par)
-                                   for p in teams})
-        season = (entry.get("start") or "")[:4] or str(now.year)
+        day_st = standings(teams, team_golfers(day=day, par=par))
         fname = f"{season} {entry['name']} - Day {day}.csv"
         snap_dir.mkdir(parents=True, exist_ok=True)
         (snap_dir / fname).write_text(day_csv(day_st), encoding="utf-8")

@@ -32,7 +32,7 @@ VENUES = {
     (2000, "open"): ("Old Course at St Andrews", "St Andrews, Scotland", date(2000, 7, 20), date(2000, 7, 23)),
     (2000, "pga"): ("Valhalla Golf Club", "Louisville, KY", date(2000, 8, 17), date(2000, 8, 20)),
 }
-OUT_POS = {"RETD": "WD", "WD": "WD", "DQ": "DQ", "DSQ": "DQ", "DNS": "DNS", "CUT": "CUT", "MC": "CUT"}
+OUT_POS = {"RETD": "WD", "WD": "WD", "DQ": "DQ", "DSQ": "DQ", "DNS": "DNP", "CUT": "CUT", "MC": "CUT"}
 
 
 def path_for(root: Path, year: int, name: str) -> Path:

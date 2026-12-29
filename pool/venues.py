@@ -15,7 +15,7 @@ from pathlib import Path
 
 from . import wikipedia
 
-PER_RUN = 8  # Wikipedia pages read per run, so the catch-up is gentle
+PER_RUN = 120  # Wikipedia pages read per run: enough to check every past major in one run
 STOP = {"golf", "club", "course", "links", "country", "cc", "gc", "the", "resort", "no",
         "national", "at", "and", "of", "state", "park", "championship"}
 STATES = {
@@ -36,16 +36,58 @@ def _words(name: str) -> set:
     return {w for w in re.findall(r"[a-z]+", (name or "").lower()) if w not in STOP and len(w) > 1}
 
 
+COUNTRIES = ("Scotland", "England", "Northern Ireland", "Wales")
+US_PLACE = re.compile(r"^[^,]+, [A-Z]{2}$")
+UK_PLACE = re.compile(r"^[^,]+, (%s)$" % "|".join(COUNTRIES))
+
+
 def tidy_place(place: str) -> str:
-    """'Pinehurst, North Carolina, U.S.' -> 'Pinehurst, NC' (the style ESPN uses)."""
+    """'Pinehurst, North Carolina, U.S.' -> 'Pinehurst, NC' (the style ESPN uses);
+    'Hoylake, Merseyside, England' -> 'Hoylake, England'."""
     parts = [p.strip() for p in (place or "").split(",") if p.strip()]
-    parts = [p for p in parts if p.lower().rstrip(".") not in ("u.s", "us", "usa", "united states")]
+    parts = [p for p in parts if p.lower().rstrip(".") not in ("u.s", "us", "usa", "united states", "uk",
+                                                               "united kingdom")]
     if len(parts) >= 2 and parts[-1].lower() in STATES:
         parts = [parts[0], STATES[parts[-1].lower()]]
+    elif len(parts) >= 2 and parts[-1] in COUNTRIES:
+        parts = [parts[0], parts[-1]]
     return ", ".join(parts)
 
 
-def merge(espn: dict | None, wiki: dict) -> dict:
+def place_ok(key: str, place: str) -> bool:
+    """City, ST for the three U.S. majors; City, Country for the Open."""
+    return bool((UK_PLACE if key == "open" else US_PLACE).match(place or ""))
+
+
+def problems(entry: dict) -> list[str]:
+    """What's missing or malformed in a finished major's details."""
+    v = entry.get("venue") or {}
+    out = []
+    if not v.get("course"):
+        out.append("course")
+    if not place_ok(entry.get("key"), v.get("place")):
+        out.append(f"place ({v.get('place') or 'blank'})")
+    if not v.get("par"):
+        out.append("par")
+    if not v.get("yards"):
+        out.append("yards")
+    if not (entry.get("start") and entry.get("end")) or entry["start"] > entry["end"]:
+        out.append("dates")
+    return out
+
+
+def audit(docs: Path) -> list[str]:
+    """One line per finished major with missing or malformed details."""
+    lines = []
+    for path in sorted((docs / "data").glob("[0-9][0-9][0-9][0-9].json")):
+        data = json.loads(path.read_text(encoding="utf-8"))
+        for entry in data.get("majors", []):
+            if entry.get("state") == "final" and problems(entry):
+                lines.append(f"{data.get('year')} {entry.get('name')}: {', '.join(problems(entry))}")
+    return lines
+
+
+def merge(espn: dict | None, wiki: dict, key: str | None = None) -> dict:
     v = dict(espn or {})
     if wiki.get("course") and (not v.get("course") or not (_words(v["course"]) & _words(wiki["course"]))):
         # ESPN has no course, or a different course altogether: use Wikipedia's
@@ -55,6 +97,13 @@ def merge(espn: dict | None, wiki: dict) -> dict:
     for k in ("course", "place", "par", "yards"):
         if not v.get(k) and wiki.get(k):
             v[k] = tidy_place(wiki[k]) if k == "place" else wiki[k]
+    if key and not place_ok(key, v.get("place")):
+        # ESPN's place lacks the state or country ("Hoylake"): tidy it, or use Wikipedia's
+        tidied = tidy_place(v.get("place"))
+        if place_ok(key, tidied):
+            v["place"] = tidied
+        elif place_ok(key, tidy_place(wiki.get("place"))):
+            v["place"] = tidy_place(wiki["place"])
     return v
 
 
@@ -80,7 +129,7 @@ def fill(docs: Path, config: dict, fetch=wikipedia.fetch_html, limit: int = PER_
             except Exception as exc:
                 print(f"[venues] {year} {entry.get('name')}: couldn't read Wikipedia ({exc}); will retry")
                 continue
-            new = merge(entry.get("venue"), wiki)
+            new = merge(entry.get("venue"), wiki, entry.get("key"))
             if fix:
                 new.update(fix)
             if new != (entry.get("venue") or {}):

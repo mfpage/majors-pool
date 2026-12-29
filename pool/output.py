@@ -33,6 +33,12 @@ def day_csv(standings: list[Standing]) -> str:
             rows.append(row)
         if group < 2:
             rows.append(blank)
+    if any(len(s.golfers) > 12 for s in standings):  # 2002 backup golfers
+        rows.append(blank)
+        row = ["Backup"]
+        for s in standings:
+            row += _golfer_cells(s.golfers[12] if len(s.golfers) > 12 else None)
+        rows.append(row)
     rows += [blank, blank]
 
     def info(label, values):
