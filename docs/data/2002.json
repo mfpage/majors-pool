@@ -8,6 +8,17 @@
  ],
  "overall": [
   {
+   "person": "David",
+   "ranks": {
+    "masters": 2,
+    "usopen": 1,
+    "open": 3,
+    "pga": 1
+   },
+   "total": 7,
+   "place": 1
+  },
+  {
    "person": "Alan",
    "ranks": {
     "masters": 1,
@@ -19,28 +30,6 @@
    "place": 1
   },
   {
-   "person": "David",
-   "ranks": {
-    "masters": 3,
-    "usopen": 1,
-    "open": 3,
-    "pga": 1
-   },
-   "total": 8,
-   "place": 2
-  },
-  {
-   "person": "Judy",
-   "ranks": {
-    "masters": 2,
-    "usopen": 4,
-    "open": 4,
-    "pga": 2
-   },
-   "total": 12,
-   "place": 3
-  },
-  {
    "person": "Michael",
    "ranks": {
     "masters": 4,
@@ -49,7 +38,18 @@
     "pga": 4
    },
    "total": 13,
-   "place": 4
+   "place": 3
+  },
+  {
+   "person": "Judy",
+   "ranks": {
+    "masters": 3,
+    "usopen": 4,
+    "open": 4,
+    "pga": 2
+   },
+   "total": 13,
+   "place": 3
   }
  ],
  "majors": [
@@ -70,7 +70,7 @@
     {
      "day": 1,
      "file": "snapshots/2002/2002 Masters - Day 1.csv",
-     "saved": "2026-12-28T18:53-05:00",
+     "saved": "2026-12-28T21:54-05:00",
      "ranks": {
       "David": 4,
       "Michael": 2,
@@ -87,7 +87,7 @@
     {
      "day": 2,
      "file": "snapshots/2002/2002 Masters - Day 2.csv",
-     "saved": "2026-12-28T18:53-05:00",
+     "saved": "2026-12-28T21:54-05:00",
      "ranks": {
       "David": 3,
       "Michael": 4,
@@ -104,7 +104,7 @@
     {
      "day": 3,
      "file": "snapshots/2002/2002 Masters - Day 3.csv",
-     "saved": "2026-12-28T18:53-05:00",
+     "saved": "2026-12-28T21:54-05:00",
      "ranks": {
       "David": 3,
       "Michael": 4,
@@ -121,15 +121,15 @@
     {
      "day": 4,
      "file": "snapshots/2002/2002 Masters - Day 4.csv",
-     "saved": "2026-12-28T18:53-05:00",
+     "saved": "2026-12-28T21:54-05:00",
      "ranks": {
-      "David": 3,
+      "David": 2,
       "Michael": 4,
       "Alan": 1,
-      "Judy": 2
+      "Judy": 3
      },
      "totals": {
-      "David": "-17",
+      "David": "-20",
       "Michael": "+4",
       "Alan": "-26",
       "Judy": "-18"
@@ -141,9 +141,9 @@
    "standings": [
     {
      "person": "David",
-     "rank": 3,
-     "total": "-17",
-     "usable": 7,
+     "rank": 2,
+     "total": "-20",
+     "usable": 8,
      "counting": 5,
      "golfers": [
       {
@@ -168,7 +168,7 @@
        "score": "+2",
        "status": "F",
        "out": false,
-       "counts": true
+       "counts": false
       },
       {
        "name": "Colin Montgomerie",
@@ -198,7 +198,7 @@
        "name": "Hal Sutton",
        "espn": "Hal Sutton",
        "score": null,
-       "status": "WD",
+       "status": "Replaced",
        "out": true,
        "counts": false
       },
@@ -241,6 +241,14 @@
        "status": "CUT",
        "out": true,
        "counts": false
+      },
+      {
+       "name": "Shigeki Maruyama",
+       "espn": "Shigeki Maruyama",
+       "score": "-1",
+       "status": "F",
+       "out": false,
+       "counts": true
       }
      ]
     },
@@ -344,6 +352,14 @@
        "espn": null,
        "score": null,
        "status": "DNP",
+       "out": true,
+       "counts": false
+      },
+      {
+       "name": "Notah Begay",
+       "espn": null,
+       "score": null,
+       "status": "Backup",
        "out": true,
        "counts": false
       }
@@ -451,12 +467,20 @@
        "status": "CUT",
        "out": true,
        "counts": false
+      },
+      {
+       "name": "Steve Flesch",
+       "espn": null,
+       "score": null,
+       "status": "Backup",
+       "out": true,
+       "counts": false
       }
      ]
     },
     {
      "person": "Judy",
-     "rank": 2,
+     "rank": 3,
      "total": "-18",
      "usable": 8,
      "counting": 5,
@@ -556,6 +580,14 @@
        "status": "CUT",
        "out": true,
        "counts": false
+      },
+      {
+       "name": "Dudley Hart",
+       "espn": null,
+       "score": null,
+       "status": "Backup",
+       "out": true,
+       "counts": false
       }
      ]
     }
@@ -597,6 +629,13 @@
      "suggestion": null
     },
     {
+     "person": "Michael",
+     "roster": "Notah Begay",
+     "espn": null,
+     "kind": "dnp",
+     "suggestion": null
+    },
+    {
      "person": "Alan",
      "roster": "Thomas Bjorn",
      "espn": "Thomas Bjørn",
@@ -611,16 +650,30 @@
      "suggestion": null
     },
     {
+     "person": "Alan",
+     "roster": "Steve Flesch",
+     "espn": null,
+     "kind": "dnp",
+     "suggestion": null
+    },
+    {
      "person": "Judy",
      "roster": "Angel Cabrera",
      "espn": "Ángel Cabrera",
      "kind": "spelling",
      "suggestion": null
+    },
+    {
+     "person": "Judy",
+     "roster": "Dudley Hart",
+     "espn": null,
+     "kind": "dnp",
+     "suggestion": null
     }
    ],
    "field_size": 98,
    "error": null,
-   "updated": "2026-12-28T18:53-05:00",
+   "updated": "2026-12-28T21:54-05:00",
    "venue_checked": true
   },
   {
@@ -640,7 +693,7 @@
     {
      "day": 1,
      "file": "snapshots/2002/2002 US Open - Day 1.csv",
-     "saved": "2026-12-28T18:53-05:00",
+     "saved": "2026-12-28T21:54-05:00",
      "ranks": {
       "David": 2,
       "Michael": 3,
@@ -657,7 +710,7 @@
     {
      "day": 2,
      "file": "snapshots/2002/2002 US Open - Day 2.csv",
-     "saved": "2026-12-28T18:53-05:00",
+     "saved": "2026-12-28T21:54-05:00",
      "ranks": {
       "David": 3,
       "Michael": 1,
@@ -674,7 +727,7 @@
     {
      "day": 3,
      "file": "snapshots/2002/2002 US Open - Day 3.csv",
-     "saved": "2026-12-28T18:53-05:00",
+     "saved": "2026-12-28T21:54-05:00",
      "ranks": {
       "David": 3,
       "Michael": 1,
@@ -691,7 +744,7 @@
     {
      "day": 4,
      "file": "snapshots/2002/2002 US Open - Day 4.csv",
-     "saved": "2026-12-28T18:53-05:00",
+     "saved": "2026-12-28T21:54-05:00",
      "ranks": {
       "David": 1,
       "Michael": 3,
@@ -811,6 +864,14 @@
        "status": "CUT",
        "out": true,
        "counts": false
+      },
+      {
+       "name": "Shigeki Maruyama",
+       "espn": "Shigeki Maruyama",
+       "score": null,
+       "status": "Backup",
+       "out": true,
+       "counts": false
       }
      ]
     },
@@ -889,7 +950,7 @@
        "name": "Chris Perry",
        "espn": "Chris Perry",
        "score": null,
-       "status": "DNS",
+       "status": "DNP",
        "out": true,
        "counts": false
       },
@@ -914,6 +975,14 @@
        "espn": null,
        "score": null,
        "status": "DNP",
+       "out": true,
+       "counts": false
+      },
+      {
+       "name": "Notah Begay",
+       "espn": null,
+       "score": null,
+       "status": "Backup",
        "out": true,
        "counts": false
       }
@@ -1021,6 +1090,14 @@
        "status": "WD",
        "out": true,
        "counts": false
+      },
+      {
+       "name": "Steve Flesch",
+       "espn": "Steve Flesch",
+       "score": null,
+       "status": "Backup",
+       "out": true,
+       "counts": false
       }
      ]
     },
@@ -1126,6 +1203,14 @@
        "status": "F",
        "out": false,
        "counts": true
+      },
+      {
+       "name": "Dudley Hart",
+       "espn": "Dudley Hart",
+       "score": null,
+       "status": "Backup",
+       "out": true,
+       "counts": false
       }
      ]
     }
@@ -1160,6 +1245,13 @@
      "suggestion": null
     },
     {
+     "person": "Michael",
+     "roster": "Notah Begay",
+     "espn": null,
+     "kind": "dnp",
+     "suggestion": null
+    },
+    {
      "person": "Alan",
      "roster": "Thomas Bjorn",
      "espn": "Thomas Bjørn",
@@ -1183,7 +1275,7 @@
    ],
    "field_size": 158,
    "error": null,
-   "updated": "2026-12-28T18:53-05:00",
+   "updated": "2026-12-28T21:54-05:00",
    "venue_checked": true
   },
   {
@@ -1203,7 +1295,7 @@
     {
      "day": 1,
      "file": "snapshots/2002/2002 British Open - Day 1.csv",
-     "saved": "2026-12-28T18:53-05:00",
+     "saved": "2026-12-28T21:54-05:00",
      "ranks": {
       "David": 4,
       "Michael": 2,
@@ -1220,7 +1312,7 @@
     {
      "day": 2,
      "file": "snapshots/2002/2002 British Open - Day 2.csv",
-     "saved": "2026-12-28T18:53-05:00",
+     "saved": "2026-12-28T21:54-05:00",
      "ranks": {
       "David": 3,
       "Michael": 4,
@@ -1237,7 +1329,7 @@
     {
      "day": 3,
      "file": "snapshots/2002/2002 British Open - Day 3.csv",
-     "saved": "2026-12-28T18:53-05:00",
+     "saved": "2026-12-28T21:54-05:00",
      "ranks": {
       "David": 4,
       "Michael": 1,
@@ -1254,7 +1346,7 @@
     {
      "day": 4,
      "file": "snapshots/2002/2002 British Open - Day 4.csv",
-     "saved": "2026-12-28T18:53-05:00",
+     "saved": "2026-12-28T21:54-05:00",
      "ranks": {
       "David": 3,
       "Michael": 2,
@@ -1374,6 +1466,14 @@
        "status": "F",
        "out": false,
        "counts": false
+      },
+      {
+       "name": "Shigeki Maruyama",
+       "espn": "Shigeki Maruyama",
+       "score": null,
+       "status": "Backup",
+       "out": true,
+       "counts": false
       }
      ]
     },
@@ -1468,7 +1568,7 @@
        "name": "Kenny Perry",
        "espn": "Kenny Perry",
        "score": null,
-       "status": "DNS",
+       "status": "DNP",
        "out": true,
        "counts": false
       },
@@ -1478,6 +1578,14 @@
        "score": "E",
        "status": "F",
        "out": false,
+       "counts": false
+      },
+      {
+       "name": "Notah Begay",
+       "espn": null,
+       "score": null,
+       "status": "Backup",
+       "out": true,
        "counts": false
       }
      ]
@@ -1584,6 +1692,14 @@
        "status": "F",
        "out": false,
        "counts": true
+      },
+      {
+       "name": "Steve Flesch",
+       "espn": null,
+       "score": null,
+       "status": "Backup",
+       "out": true,
+       "counts": false
       }
      ]
     },
@@ -1670,7 +1786,7 @@
        "name": "Paul Azinger",
        "espn": "Paul Azinger",
        "score": null,
-       "status": "DNS",
+       "status": "DNP",
        "out": true,
        "counts": false
       },
@@ -1688,6 +1804,14 @@
        "score": "+5",
        "status": "F",
        "out": false,
+       "counts": false
+      },
+      {
+       "name": "Dudley Hart",
+       "espn": "Dudley Hart",
+       "score": null,
+       "status": "Backup",
+       "out": true,
        "counts": false
       }
      ]
@@ -1730,6 +1854,13 @@
      "suggestion": null
     },
     {
+     "person": "Michael",
+     "roster": "Notah Begay",
+     "espn": null,
+     "kind": "dnp",
+     "suggestion": null
+    },
+    {
      "person": "Alan",
      "roster": "Thomas Bjorn",
      "espn": "Thomas Bjørn",
@@ -1751,6 +1882,13 @@
      "suggestion": null
     },
     {
+     "person": "Alan",
+     "roster": "Steve Flesch",
+     "espn": null,
+     "kind": "dnp",
+     "suggestion": null
+    },
+    {
      "person": "Judy",
      "roster": "Angel Cabrera",
      "espn": "Ángel Cabrera",
@@ -1760,7 +1898,7 @@
    ],
    "field_size": 159,
    "error": null,
-   "updated": "2026-12-28T18:53-05:00",
+   "updated": "2026-12-28T21:54-05:00",
    "venue_checked": true
   },
   {
@@ -1780,7 +1918,7 @@
     {
      "day": 1,
      "file": "snapshots/2002/2002 PGA Championship - Day 1.csv",
-     "saved": "2026-12-28T18:53-05:00",
+     "saved": "2026-12-28T21:54-05:00",
      "ranks": {
       "David": 1,
       "Michael": 3,
@@ -1797,7 +1935,7 @@
     {
      "day": 2,
      "file": "snapshots/2002/2002 PGA Championship - Day 2.csv",
-     "saved": "2026-12-28T18:53-05:00",
+     "saved": "2026-12-28T21:54-05:00",
      "ranks": {
       "David": 3,
       "Michael": 2,
@@ -1814,7 +1952,7 @@
     {
      "day": 3,
      "file": "snapshots/2002/2002 PGA Championship - Day 3.csv",
-     "saved": "2026-12-28T18:53-05:00",
+     "saved": "2026-12-28T21:54-05:00",
      "ranks": {
       "David": 1,
       "Michael": 3,
@@ -1831,7 +1969,7 @@
     {
      "day": 4,
      "file": "snapshots/2002/2002 PGA Championship - Day 4.csv",
-     "saved": "2026-12-28T18:53-05:00",
+     "saved": "2026-12-28T21:54-05:00",
      "ranks": {
       "David": 1,
       "Michael": 4,
@@ -1951,6 +2089,14 @@
        "status": "F",
        "out": false,
        "counts": false
+      },
+      {
+       "name": "Shigeki Maruyama",
+       "espn": "Shigeki Maruyama",
+       "score": null,
+       "status": "Backup",
+       "out": true,
+       "counts": false
       }
      ]
     },
@@ -2055,6 +2201,14 @@
        "score": "+8",
        "status": "F",
        "out": false,
+       "counts": false
+      },
+      {
+       "name": "Notah Begay",
+       "espn": null,
+       "score": null,
+       "status": "Backup",
+       "out": true,
        "counts": false
       }
      ]
@@ -2161,6 +2315,14 @@
        "status": "F",
        "out": false,
        "counts": false
+      },
+      {
+       "name": "Steve Flesch",
+       "espn": "Steve Flesch",
+       "score": null,
+       "status": "Backup",
+       "out": true,
+       "counts": false
       }
      ]
     },
@@ -2266,6 +2428,14 @@
        "status": "CUT",
        "out": true,
        "counts": false
+      },
+      {
+       "name": "Dudley Hart",
+       "espn": "Dudley Hart",
+       "score": null,
+       "status": "Backup",
+       "out": true,
+       "counts": false
       }
      ]
     }
@@ -2288,6 +2458,13 @@
     {
      "person": "Michael",
      "roster": "Chris Perry",
+     "espn": null,
+     "kind": "dnp",
+     "suggestion": null
+    },
+    {
+     "person": "Michael",
+     "roster": "Notah Begay",
      "espn": null,
      "kind": "dnp",
      "suggestion": null
@@ -2316,9 +2493,9 @@
    ],
    "field_size": 158,
    "error": null,
-   "updated": "2026-12-28T18:53-05:00",
+   "updated": "2026-12-28T21:54-05:00",
    "venue_checked": true
   }
  ],
- "updated": "2026-12-28T18:53-05:00"
+ "updated": "2026-12-28T21:54-05:00"
 }
