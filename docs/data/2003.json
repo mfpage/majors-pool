@@ -513,7 +513,7 @@
        "name": "Thomas Bjorn",
        "espn": "Thomas Bjørn",
        "score": null,
-       "status": "DNS",
+       "status": "DNP",
        "out": true,
        "counts": false
       },
@@ -1423,7 +1423,7 @@
        "name": "Rocco Mediate",
        "espn": "Rocco Mediate",
        "score": null,
-       "status": "DNS",
+       "status": "DNP",
        "out": true,
        "counts": false
       },
