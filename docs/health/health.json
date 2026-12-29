@@ -839,7 +839,7 @@
   ],
   "field_size": 161,
   "error": null,
-  "updated": "2026-12-28T21:59-05:00",
+  "updated": "2026-12-29T06:37-05:00",
   "snapshots": [
    {
     "day": 1,
@@ -1566,6 +1566,6 @@
   "Judy"
  ],
  "year": 2026,
- "updated": "2026-12-28T21:59-05:00",
+ "updated": "2026-12-29T06:37-05:00",
  "signature": "[[\"Majors on ESPN's schedule\", \"pass\", \"\"], [\"Pool page updates\", \"pass\", \"\"], [\"This week's tournament\", \"pass\", \"\"], [\"Leaderboard feed (main source)\", \"pass\", \"\"], [\"Backup sources\", \"pass\", \"\"], [\"Golfer statuses\", \"pass\", \"\"], [\"Scores add up\", \"pass\", \"\"], [\"Cut\", \"warn\", \"\"], [\"Pool scoring\", \"pass\", \"\"], [\"Day files\", \"pass\", \"\"], [\"Roster names\", \"pass\", \"All 48 found on ESPN this year, spelled as in the teams file.\"], [\"Course details\", \"pass\", \"\"]]"
 }

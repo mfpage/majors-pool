@@ -606,7 +606,8 @@
    ],
    "field_size": 87,
    "error": null,
-   "updated": "2026-11-10T18:09-05:00"
+   "updated": "2026-11-10T18:09-05:00",
+   "venue_checked": true
   },
   {
    "key": "usopen",
@@ -1161,7 +1162,8 @@
    ],
    "field_size": 156,
    "error": null,
-   "updated": "2026-11-10T18:09-05:00"
+   "updated": "2026-11-10T18:09-05:00",
+   "venue_checked": true
   },
   {
    "key": "open",
