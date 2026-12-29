@@ -399,6 +399,14 @@ def update(now: datetime | None = None, fetch=espn.fetch_leaderboard, find=espn.
     else:
         print("No changes.")
 
+    # Course details for past majors (before the health check, which reports on them)
+    if (DOCS / "data").exists():
+        try:
+            from . import venues
+            venues.fill(DOCS, config)
+        except Exception as exc:
+            print(f"[venues] skipped this run: {exc!r}")
+
     # Health check on this week's tournament (unlisted page)
     if check_health and not backfill and config.get("health_page"):
         try:
@@ -411,11 +419,6 @@ def update(now: datetime | None = None, fetch=espn.fetch_leaderboard, find=espn.
             (ROOT / ".alert").write_text("A health check newly failed. See the health page.\n")
 
     if (DOCS / "data").exists():
-        try:  # course details for past majors, a few per run
-            from . import venues
-            venues.fill(DOCS, config)
-        except Exception as exc:
-            print(f"[venues] skipped this run: {exc!r}")
         write_index()
     write_pages(config)
 
