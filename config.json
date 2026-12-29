@@ -14,13 +14,20 @@
     "Jeev Singh": "Jeev Milkha Singh"
   },
   "venue_overrides": {
-    "_note": "Course details for majors where ESPN's record lacks them or has them wrong. Applied on every run and backfill.",
     "2001": {
       "pga": {
         "course": "Atlanta Athletic Club (Highlands Course)",
         "place": "Duluth, GA",
         "par": 70,
         "yards": 7213
+      }
+    },
+    "2003": {
+      "usopen": {
+        "course": "Olympia Fields Country Club (North Course)"
+      },
+      "pga": {
+        "course": "Oak Hill Country Club (East Course)"
       }
     },
     "2004": {
@@ -35,12 +42,22 @@
         "place": "Troon, Scotland"
       }
     },
-    "2003": {
+    "2006": {
+      "open": {
+        "place": "Hoylake, England"
+      }
+    },
+    "2008": {
       "usopen": {
-        "course": "Olympia Fields Country Club (North Course)"
+        "place": "La Jolla, CA"
       },
       "pga": {
-        "course": "Oak Hill Country Club (East Course)"
+        "place": "Bloomfield Township, MI"
+      }
+    },
+    "2009": {
+      "open": {
+        "place": "Turnberry, Scotland"
       }
     },
     "2010": {
@@ -48,12 +65,42 @@
         "course": "Pebble Beach Golf Links",
         "place": "Pebble Beach, CA"
       }
-    }
+    },
+    "2013": {
+      "usopen": {
+        "place": "Ardmore, PA"
+      }
+    },
+    "2014": {
+      "open": {
+        "place": "Hoylake, England"
+      }
+    },
+    "2015": {
+      "usopen": {
+        "place": "University Place, WA"
+      }
+    },
+    "2023": {
+      "open": {
+        "place": "Hoylake, England"
+      }
+    },
+    "_note": "Course details for majors where ESPN's record lacks them or has them wrong. Applied on every run and backfill."
   },
   "locked_seasons": {
     "_note": "Seasons checked against the trophies (Dec 28, 2026). Their results are never rebuilt or re-read. To redo one, remove its year here first.",
     "seasons": [
-      "1999-2026"
+      "1999-2001",
+      "2003-2026"
     ]
+  },
+  "backups": {
+    "_note": "2002 backup rule: each person's 13th golfer (last row of the teams file) replaces a golfer who withdrew before play started through injury or illness. Listed here: season, major, person, and the golfer the backup replaced.",
+    "2002": {
+      "masters": {
+        "David": "Hal Sutton"
+      }
+    }
   }
 }
