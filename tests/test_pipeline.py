@@ -48,7 +48,9 @@ def fake_find(year, overrides, tests=None):
 def in_sandbox(fn):
     tmp = Path(tempfile.mkdtemp())
     shutil.copytree(REPO / "teams", tmp / "teams")
-    shutil.copy(REPO / "config.json", tmp / "config.json")
+    cfg = json.loads((REPO / "config.json").read_text(encoding="utf-8"))
+    cfg.pop("locked_seasons", None)  # the tests replay locked seasons on purpose
+    (tmp / "config.json").write_text(json.dumps(cfg), encoding="utf-8")
     old = run.ROOT, run.DOCS
     run.ROOT, run.DOCS = tmp, tmp / "docs"
     try:
@@ -394,3 +396,24 @@ def test_venue_fill(tmp_path):
     assert n == 1 and calls == ["2005 Masters Tournament"]
     assert out["majors"][0]["venue"]["par"] == 72 and out["majors"][0]["standings"] == ["kept"]
     assert venues.fill(tmp_path, {}, fetch=lambda t: calls.append(t) or html) == 0 and len(calls) == 1
+
+
+def test_locked_season():
+    assert run.locked_years({"locked_seasons": {"seasons": ["1999-2001", 2005]}}) == {1999, 2000, 2001, 2005}
+    def go(tmp):
+        cfg = json.loads((tmp / "config.json").read_text())
+        cfg["locked_seasons"] = {"seasons": ["2026"]}
+        (tmp / "config.json").write_text(json.dumps(cfg))
+        (tmp / "docs" / "data").mkdir(parents=True)
+        saved = {"year": 2026, "majors": [{"key": "masters", "name": "Masters", "state": "final",
+                                           "standings": [{"person": "Judy", "rank": 1, "total": "-9"}]}],
+                 "overall": [{"person": "Judy", "place": 1, "total": 1}]}
+        path = tmp / "docs" / "data" / "2026.json"
+        path.write_text(json.dumps(saved))
+        boom = lambda eid: (_ for _ in ()).throw(AssertionError("locked season was fetched"))
+        assert run.update(backfill=True, year=2026, fetch=boom, find=fake_find, venue=lambda e: {}) is False
+        assert json.loads(path.read_text()) == saved
+        run.update(check_health=False, now=datetime(2026, 4, 9, 20, 0, tzinfo=run.TZ),
+                   fetch=boom, find=fake_find, venue=lambda e: {})
+        assert json.loads(path.read_text())["majors"][0]["standings"][0]["total"] == "-9"
+    in_sandbox(go)
