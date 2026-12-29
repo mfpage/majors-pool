@@ -63,8 +63,8 @@
    "venue": {
     "course": "Augusta National Golf Club",
     "place": "Augusta, GA",
-    "par": 0,
-    "yards": 0
+    "par": 72,
+    "yards": 7445
    },
    "snapshots": [
     {
@@ -613,7 +613,8 @@
    ],
    "field_size": 94,
    "error": null,
-   "updated": "2026-11-10T18:08-05:00"
+   "updated": "2026-11-10T18:08-05:00",
+   "venue_checked": true
   },
   {
    "key": "usopen",
@@ -1189,7 +1190,8 @@
    ],
    "field_size": 156,
    "error": null,
-   "updated": "2026-11-10T18:08-05:00"
+   "updated": "2026-11-10T18:08-05:00",
+   "venue_checked": true
   },
   {
    "key": "open",
