@@ -12,6 +12,8 @@ from pathlib import Path
 from pool import espn, run
 from pool.espn import Event, Row
 from pool.names import match_roster
+from pool.scoring import standings
+from pool.output import day_csv
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parent
@@ -366,12 +368,12 @@ def test_venue_fill(tmp_path):
     import json
     from pool import venues
     assert venues.tidy_place("Pinehurst, North Carolina, U.S.") == "Pinehurst, NC"
-    assert venues.tidy_place("Sandwich, Kent, England") == "Sandwich, Kent, England"
+    assert venues.tidy_place("Sandwich, Kent, England") == "Sandwich, England"
     # wrong course from ESPN is replaced; missing yardage filled; matching course kept
     wrong = venues.merge({"course": "Plainfield CC", "place": "Edison", "par": 71, "yards": 7145},
                          {"course": "Royal St George's Golf Club", "place": "Sandwich, Kent, England",
                           "par": 71, "yards": 7106})
-    assert wrong == {"course": "Royal St George's Golf Club", "place": "Sandwich, Kent, England",
+    assert wrong == {"course": "Royal St George's Golf Club", "place": "Sandwich, England",
                      "par": 71, "yards": 7106}
     blue = venues.merge({"course": "Blue Course", "place": "", "par": 71, "yards": 7040},
                         {"course": "Pebble Beach Golf Links", "place": "Pebble Beach, California", "par": 71})
@@ -417,3 +419,41 @@ def test_locked_season():
                    fetch=boom, find=fake_find, venue=lambda e: {})
         assert json.loads(path.read_text())["majors"][0]["standings"][0]["total"] == "-9"
     in_sandbox(go)
+
+
+def test_backup_rule():
+    from pool.scoring import Golfer
+    def team(extra_out=False):
+        gs = [Golfer(f"G{i}", f"G{i}", i - 6, "F", False) for i in range(12)]
+        gs[0] = Golfer("Hal Sutton", "Hal Sutton", None, "WD", True)
+        return gs + [Golfer("Backup Guy", "Backup Guy", -9, "F", False)]
+    used = run.apply_backups({"David": team(), "Alan": team()}, {"David": "Hal Sutton"})
+    assert used["David"][0].status == "Replaced" and not used["David"][12].out
+    assert used["Alan"][12].status == "Backup" and used["Alan"][12].out
+    st = {s.person: s for s in standings({"David": [], "Alan": []}, used)}
+    assert any(g.roster_name == "Backup Guy" for g in st["David"].top5)
+    assert all(g.roster_name != "Backup Guy" for g in st["Alan"].top5)
+    teams = run.load_teams(2002)
+    assert all(len(v) == 13 for v in teams.values()) and teams["David"][12] == "Shigeki Maruyama"
+    assert "Backup" in day_csv(list(st.values()))
+
+
+def test_place_format_and_audit(tmp_path):
+    from pool import venues
+    assert venues.tidy_place("Hoylake, Merseyside, England") == "Hoylake, England"
+    assert venues.tidy_place("Pinehurst, North Carolina, U.S.") == "Pinehurst, NC"
+    fixed = venues.merge({"course": "Royal Liverpool GC", "place": "Hoylake", "par": 72, "yards": 7258},
+                         {"course": "Royal Liverpool Golf Club", "place": "Hoylake, Merseyside, England"}, "open")
+    assert fixed["place"] == "Hoylake, England" and fixed["course"] == "Royal Liverpool GC"
+    good = {"key": "masters", "name": "Masters", "state": "final", "start": "2010-04-08", "end": "2010-04-11",
+            "venue": {"course": "Augusta National Golf Club", "place": "Augusta, GA", "par": 72, "yards": 7435}}
+    bad = {"key": "open", "name": "British Open", "state": "final", "start": "2006-07-20", "end": "2006-07-23",
+           "venue": {"course": "Royal Liverpool GC", "place": "Hoylake", "par": 72, "yards": 0}}
+    (tmp_path / "data").mkdir()
+    (tmp_path / "data" / "2006.json").write_text(json.dumps({"year": 2006, "majors": [good, bad]}))
+    assert venues.audit(tmp_path) == ["2006 British Open: place (Hoylake), yards"]
+
+
+def test_dns_shown_as_dnp():
+    assert espn._out_status({}, "DNS") == "DNP"
+    assert espn._out_status({"description": "Did not start"}, "") == "DNP"
