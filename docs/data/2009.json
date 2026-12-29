@@ -613,7 +613,8 @@
    ],
    "field_size": 96,
    "error": null,
-   "updated": "2026-11-10T18:08-05:00"
+   "updated": "2026-11-10T18:08-05:00",
+   "venue_checked": true
   },
   {
    "key": "usopen",
@@ -1161,7 +1162,8 @@
    ],
    "field_size": 160,
    "error": null,
-   "updated": "2026-11-10T18:08-05:00"
+   "updated": "2026-11-10T18:08-05:00",
+   "venue_checked": true
   },
   {
    "key": "open",
@@ -1730,7 +1732,8 @@
    ],
    "field_size": 156,
    "error": null,
-   "updated": "2026-11-10T18:08-05:00"
+   "updated": "2026-11-10T18:08-05:00",
+   "venue_checked": true
   },
   {
    "key": "pga",
@@ -2292,7 +2295,8 @@
    ],
    "field_size": 156,
    "error": null,
-   "updated": "2026-11-10T18:08-05:00"
+   "updated": "2026-11-10T18:08-05:00",
+   "venue_checked": true
   }
  ],
  "updated": "2026-11-10T18:08-05:00"

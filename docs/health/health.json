@@ -57,8 +57,8 @@
   },
   {
    "name": "Course details",
-   "status": "warn",
-   "detail": "12 finished majors incomplete: 2006 Masters: par, yards; 2006 British Open: place (Hoylake); 2007 Masters: par, yards; 2008 Masters: par, yards; 2008 US Open: place (La Jolla); 2008 PGA Championship: place (Bloomfield Township); 2009 British Open: place (Turnberry, Ayrshire); 2010 Masters: par, yards; 2013 US Open: place (Ardmore); 2014 British Open: place (Hoylake); 2015 US Open: place (University Place); 2023 British Open: place (Hoylake)."
+   "status": "pass",
+   "detail": "Every finished major has its course, place, par, yards and dates."
   }
  ],
  "failing": [],
@@ -839,7 +839,7 @@
   ],
   "field_size": 161,
   "error": null,
-  "updated": "2026-12-28T21:54-05:00",
+  "updated": "2026-12-28T21:59-05:00",
   "snapshots": [
    {
     "day": 1,
@@ -1566,6 +1566,6 @@
   "Judy"
  ],
  "year": 2026,
- "updated": "2026-12-28T21:54-05:00",
- "signature": "[[\"Majors on ESPN's schedule\", \"pass\", \"\"], [\"Pool page updates\", \"pass\", \"\"], [\"This week's tournament\", \"pass\", \"\"], [\"Leaderboard feed (main source)\", \"pass\", \"\"], [\"Backup sources\", \"pass\", \"\"], [\"Golfer statuses\", \"pass\", \"\"], [\"Scores add up\", \"pass\", \"\"], [\"Cut\", \"warn\", \"\"], [\"Pool scoring\", \"pass\", \"\"], [\"Day files\", \"pass\", \"\"], [\"Roster names\", \"pass\", \"All 48 found on ESPN this year, spelled as in the teams file.\"], [\"Course details\", \"warn\", \"\"]]"
+ "updated": "2026-12-28T21:59-05:00",
+ "signature": "[[\"Majors on ESPN's schedule\", \"pass\", \"\"], [\"Pool page updates\", \"pass\", \"\"], [\"This week's tournament\", \"pass\", \"\"], [\"Leaderboard feed (main source)\", \"pass\", \"\"], [\"Backup sources\", \"pass\", \"\"], [\"Golfer statuses\", \"pass\", \"\"], [\"Scores add up\", \"pass\", \"\"], [\"Cut\", \"warn\", \"\"], [\"Pool scoring\", \"pass\", \"\"], [\"Day files\", \"pass\", \"\"], [\"Roster names\", \"pass\", \"All 48 found on ESPN this year, spelled as in the teams file.\"], [\"Course details\", \"pass\", \"\"]]"
 }
