@@ -457,3 +457,11 @@ def test_place_format_and_audit(tmp_path):
 def test_dns_shown_as_dnp():
     assert espn._out_status({}, "DNS") == "DNP"
     assert espn._out_status({"description": "Did not start"}, "") == "DNP"
+
+
+def test_place_with_coordinates_and_generic_course():
+    from pool import venues
+    assert venues.tidy_place("Brookline, Massachusetts 42°19′N 71°9′W \ufeff / \ufeff 42.317°N") == "Brookline, MA"
+    kept = venues.merge({"course": "The Country Club", "place": "Brookline, MA", "par": 70, "yards": 7254},
+                        {"course": "The Country Club", "place": "Brookline, Massachusetts 42°19′N", "par": 70}, "usopen")
+    assert kept["place"] == "Brookline, MA"
