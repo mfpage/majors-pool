@@ -44,7 +44,8 @@ UK_PLACE = re.compile(r"^[^,]+, (%s)$" % "|".join(COUNTRIES))
 def tidy_place(place: str) -> str:
     """'Pinehurst, North Carolina, U.S.' -> 'Pinehurst, NC' (the style ESPN uses);
     'Hoylake, Merseyside, England' -> 'Hoylake, England'."""
-    parts = [p.strip() for p in (place or "").split(",") if p.strip()]
+    place = re.split(r"\d+°", (place or "").replace("\ufeff", ""))[0]  # drop map coordinates
+    parts = [p.strip(" /") for p in place.split(",") if p.strip(" /")]
     parts = [p for p in parts if p.lower().rstrip(".") not in ("u.s", "us", "usa", "united states", "uk",
                                                                "united kingdom")]
     if len(parts) >= 2 and parts[-1].lower() in STATES:
@@ -89,7 +90,8 @@ def audit(docs: Path) -> list[str]:
 
 def merge(espn: dict | None, wiki: dict, key: str | None = None) -> dict:
     v = dict(espn or {})
-    if wiki.get("course") and (not v.get("course") or not (_words(v["course"]) & _words(wiki["course"]))):
+    mine, theirs = _words(v.get("course")), _words(wiki.get("course"))
+    if wiki.get("course") and (not v.get("course") or (mine and theirs and not mine & theirs)):
         # ESPN has no course, or a different course altogether: use Wikipedia's
         for k in ("course", "place", "yards", "par"):
             if wiki.get(k):
