@@ -592,7 +592,8 @@
    ],
    "field_size": 91,
    "error": null,
-   "updated": "2026-11-10T18:09-05:00"
+   "updated": "2026-11-10T18:09-05:00",
+   "venue_checked": true
   },
   {
    "key": "pga",
@@ -1154,7 +1155,8 @@
    ],
    "field_size": 156,
    "error": null,
-   "updated": "2026-11-10T18:09-05:00"
+   "updated": "2026-11-10T18:09-05:00",
+   "venue_checked": true
   },
   {
    "key": "usopen",
@@ -1165,9 +1167,9 @@
    "end": "2022-06-19",
    "venue": {
     "course": "The Country Club",
-    "place": "Brookline, MA",
+    "place": "Brookline, Massachusetts 42°19′N 71°9′W ﻿ / ﻿ 42.317°N 71.150°W ﻿ / 42.317; -71.150",
     "par": 70,
-    "yards": 7254
+    "yards": 7264
    },
    "snapshots": [
     {
@@ -1709,7 +1711,8 @@
    ],
    "field_size": 156,
    "error": null,
-   "updated": "2026-11-10T18:09-05:00"
+   "updated": "2026-11-10T18:09-05:00",
+   "venue_checked": true
   },
   {
    "key": "open",
@@ -2250,7 +2253,8 @@
    ],
    "field_size": 158,
    "error": null,
-   "updated": "2026-11-10T18:09-05:00"
+   "updated": "2026-11-10T18:09-05:00",
+   "venue_checked": true
   }
  ],
  "updated": "2026-11-10T18:09-05:00"
