@@ -42,6 +42,14 @@
         "place": "Troon, Scotland"
       }
     },
+    "2005": {
+      "usopen": {
+        "course": "Pinehurst Resort (No. 2)",
+        "place": "Pinehurst, NC",
+        "par": 70,
+        "yards": 7214
+      }
+    },
     "2006": {
       "open": {
         "place": "Hoylake, England"
@@ -66,6 +74,16 @@
         "place": "Pebble Beach, CA"
       }
     },
+    "2011": {
+      "open": {
+        "place": "Sandwich, England"
+      }
+    },
+    "2012": {
+      "open": {
+        "place": "Lytham St Annes, England"
+      }
+    },
     "2013": {
       "usopen": {
         "place": "Ardmore, PA"
@@ -74,11 +92,24 @@
     "2014": {
       "open": {
         "place": "Hoylake, England"
+      },
+      "usopen": {
+        "yards": 7562
       }
     },
     "2015": {
       "usopen": {
         "place": "University Place, WA"
+      }
+    },
+    "2021": {
+      "open": {
+        "place": "Sandwich, England"
+      }
+    },
+    "2022": {
+      "usopen": {
+        "place": "Brookline, MA"
       }
     },
     "2023": {
