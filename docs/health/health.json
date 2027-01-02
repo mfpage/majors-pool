@@ -706,6 +706,6 @@
   "Judy"
  ],
  "year": 2027,
- "updated": "2027-01-01T23:45-05:00",
+ "updated": "2027-01-02T06:50-05:00",
  "signature": "[[\"Majors on ESPN's schedule\", \"pass\", \"\"], [\"Pool page updates\", \"pass\", \"\"], [\"This week's tournament\", \"pass\", \"\"], [\"Leaderboard feed (main source)\", \"pass\", \"\"], [\"Backup sources\", \"warn\", \"\"], [\"Roster names\", \"pass\", \"All 48 found on ESPN this year, spelled as in the teams file.\"], [\"Course details\", \"pass\", \"\"]]"
 }
